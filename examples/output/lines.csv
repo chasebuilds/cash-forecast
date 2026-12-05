@@ -1,0 +1,900 @@
+scenario,week,week_start,date,direction,category,amount,source,ref,counterparty,note
+base,1,2026-12-07,2026-12-07,in,ar_collections,1741.72,ar,INV-5006,Birchline Builders,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,2953.78,ar,INV-5012,Birchline Hardware,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,3276.18,ar,INV-5023,Cobalt Dental Studio,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,2244.68,ar,INV-5024,Cobalt Dental Studio,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,1498.16,ar,INV-5050,Fernhill Builders,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,7205.98,ar,INV-5065,Fernhill Hardware,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,4326.49,ar,INV-5066,Granite Builders,"portfolio profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,11319.32,ar,INV-5068,Granite Builders,"portfolio profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,7861.20,ar,INV-5130,Juniper Auto Works,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,7650.92,ar,INV-5131,Juniper Auto Works,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,4358.92,ar,INV-5160,Larkspur Veterinary,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,15852.53,ar,INV-5161,Larkspur Veterinary,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,10200.41,ar,INV-5162,Larkspur Veterinary,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,1282.30,ar,INV-5217,Northgate Hardware,"portfolio profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,2137.70,ar,INV-5260,Oxbow Print Shop,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,5422.71,ar,INV-5261,Oxbow Print Shop,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,3908.01,ar,INV-5262,Oxbow Print Shop,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,2777.66,ar,INV-5278,Pinecrest Print Shop,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,in,ar_collections,7623.40,ar,INV-5293,Quarry Outfitters,"customer profile, median days late"
+base,1,2026-12-07,2026-12-07,out,ap_payments,3277.94,ap,B-712,Driftwood Chemicals,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,4395.32,ap,B-714,Driftwood Safety Gear,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,1097.62,ap,B-715,Driftwood Safety Gear,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,3491.23,ap,B-720,Elmstead Fasteners,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,1823.76,ap,B-722,Fernhill Office Supply,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,932.42,ap,B-723,Fernhill Office Supply,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,1283.32,ap,B-741,Larkspur Office Supply,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,974.32,ap,B-742,Millrace Packaging,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,4027.99,ap,B-751,Oxbow Pallets,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,3548.04,ap,B-759,Redfern Fuel Service,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,2448.60,ap,B-763,Saltmarsh Labels,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,3459.98,ap,B-764,Saltmarsh Labels,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,3403.42,ap,B-766,Thistle Paper Goods,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,3816.37,ap,B-767,Thistle Paper Goods,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,2729.31,ap,B-773,Willowmere Labels,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,3451.70,ap,B-775,Willowmere Labels,"past due, paid now"
+base,1,2026-12-07,2026-12-07,out,ap_payments,1312.87,ap,B-776,Willowmere Labels,"past due, paid now"
+base,1,2026-12-07,2026-12-08,in,ar_collections,6358.80,ar,INV-5356,Upland Builders,"portfolio profile, median days late"
+base,1,2026-12-07,2026-12-08,out,ap_payments,2308.19,ap,B-760,Redfern Plumbing Parts,due date
+base,1,2026-12-07,2026-12-09,out,ap_payments,4323.82,ap,B-718,Elmstead Fasteners,due date
+base,1,2026-12-07,2026-12-09,out,ap_payments,2161.99,ap,B-757,Quarry Paper Goods,due date
+base,1,2026-12-07,2026-12-09,out,ap_payments,799.30,ap,B-765,Saltmarsh Labels,due date
+base,1,2026-12-07,2026-12-10,out,subscriptions,890.00,recurring,Inventory system 2026-12-10,Inventory system,
+base,1,2026-12-07,2026-12-11,in,ar_collections,3024.94,ar,INV-5201,Northgate Builders,"customer profile, median days late"
+base,1,2026-12-07,2026-12-11,out,ap_payments,3924.29,ap,B-704,Birchline Pallets,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,1767.06,ap,B-706,Cobalt Fuel Service,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,626.73,ap,B-717,Driftwood Safety Gear,"early pay, discount taken"
+base,1,2026-12-07,2026-12-11,out,ap_payments,3660.73,ap,B-719,Elmstead Fasteners,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,692.13,ap,B-721,Fernhill Office Supply,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,4992.14,ap,B-738,Larkspur Office Supply,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,1428.86,ap,B-743,Millrace Safety Gear,"early pay, discount taken"
+base,1,2026-12-07,2026-12-11,out,ap_payments,2826.82,ap,B-744,Millrace Steel Stock,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,1788.69,ap,B-746,Millrace Steel Stock,"early pay, discount taken"
+base,1,2026-12-07,2026-12-11,out,ap_payments,4621.42,ap,B-747,Millrace Steel Stock,"early pay, discount taken"
+base,1,2026-12-07,2026-12-11,out,ap_payments,4040.60,ap,B-750,Oxbow Pallets,"early pay, discount taken"
+base,1,2026-12-07,2026-12-11,out,ap_payments,4522.03,ap,B-762,Saltmarsh Labels,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,3307.83,ap,B-770,Upland Pallets,due date
+base,1,2026-12-07,2026-12-11,out,ap_payments,1865.44,ap,B-774,Willowmere Labels,due date
+base,1,2026-12-07,2026-12-11,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-11,Fuel cards,
+base,1,2026-12-07,2026-12-11,out,payroll,46000.00,payroll,Hourly crew 2026-12-11,Hourly crew,
+base,1,2026-12-07,2026-12-11,out,payroll_tax,3519.00,payroll,Hourly crew 2026-12-11,Hourly crew,7.65% of gross
+base,1,2026-12-07,2026-12-13,out,revolver_interest,65.21,revolver,interest week 1,Revolver,8.5% on 40000
+base,2,2026-12-14,2026-12-14,in,ar_collections,2751.08,ar,INV-5202,Northgate Builders,"customer profile, median days late"
+base,2,2026-12-14,2026-12-14,in,ar_collections,1720.78,ar,INV-5353,Thistle Cafe,"customer profile, median days late"
+base,2,2026-12-14,2026-12-14,in,ar_collections,7555.90,ar,INV-5369,Vervain Auto Works,"customer profile, median days late"
+base,2,2026-12-14,2026-12-14,in,ar_collections,4744.05,ar,INV-5380,Vervain Florist,"customer profile, median days late"
+base,2,2026-12-14,2026-12-14,in,pipeline_collections,4718.55,pipeline,sales 2026-12-07,,lag 1 week(s)
+base,2,2026-12-14,2026-12-14,out,ap_payments,3151.30,ap,B-753,Quarry Office Supply,due date
+base,2,2026-12-14,2026-12-14,out,ap_payments,5099.48,ap,B-758,Redfern Fuel Service,due date
+base,2,2026-12-14,2026-12-15,out,ap_payments,622.56,ap,B-745,Millrace Steel Stock,due date
+base,2,2026-12-14,2026-12-15,out,ap_payments,3009.56,ap,B-749,Oxbow Pallets,due date
+base,2,2026-12-14,2026-12-15,out,debt_service,3200.00,recurring,Forklift loan 2026-12-15,Forklift loan,
+base,2,2026-12-14,2026-12-15,out,payroll,31000.00,payroll,Salaried staff 2026-12-15,Salaried staff,
+base,2,2026-12-14,2026-12-15,out,payroll_tax,2371.50,payroll,Salaried staff 2026-12-15,Salaried staff,7.65% of gross
+base,2,2026-12-14,2026-12-16,in,other_receipts,650.00,recurring,Scrap metal rebate 2026-12-16,Scrap metal rebate,
+base,2,2026-12-14,2026-12-16,out,ap_payments,1740.76,ap,B-735,Kettle Plumbing Parts,due date
+base,2,2026-12-14,2026-12-16,out,ap_payments,3406.85,ap,B-756,Quarry Paper Goods,"early pay, discount taken"
+base,2,2026-12-14,2026-12-17,in,ar_collections,808.22,ar,INV-5177,Millrace Outfitters,"customer profile, median days late"
+base,2,2026-12-14,2026-12-18,in,ar_collections,6025.38,ar,INV-5082,Granite Cafe,"customer profile, median days late"
+base,2,2026-12-14,2026-12-18,in,ar_collections,4972.21,ar,INV-5331,Saltmarsh Market,"customer profile, median days late"
+base,2,2026-12-14,2026-12-18,out,ap_payments,2566.61,ap,B-708,Cobalt Fuel Service,due date
+base,2,2026-12-14,2026-12-18,out,ap_payments,2765.40,ap,B-728,Hollow Oak Labels,due date
+base,2,2026-12-14,2026-12-18,out,ap_payments,3908.99,ap,B-729,Hollow Oak Labels,"early pay, discount taken"
+base,2,2026-12-14,2026-12-18,out,ap_payments,4403.16,ap,B-734,Juniper Safety Gear,due date
+base,2,2026-12-14,2026-12-18,out,debt_service,1150.00,recurring,Delivery van loan 2026-12-20,Delivery van loan,
+base,2,2026-12-14,2026-12-18,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-18,Fuel cards,
+base,3,2026-12-21,2026-12-21,in,ar_collections,2209.37,ar,INV-5049,Fernhill Builders,"customer profile, median days late"
+base,3,2026-12-21,2026-12-21,in,ar_collections,6442.28,ar,INV-5120,Ironleaf Hardware,"customer profile, median days late"
+base,3,2026-12-21,2026-12-21,in,ar_collections,3364.68,ar,INV-5140,Larkspur Dental Studio,"customer profile, median days late"
+base,3,2026-12-21,2026-12-21,in,ar_collections,2915.03,ar,INV-5395,Vervain Print Shop,"customer profile, median days late"
+base,3,2026-12-21,2026-12-21,in,pipeline_collections,14155.65,pipeline,sales 2026-12-07,,lag 2 week(s)
+base,3,2026-12-21,2026-12-21,in,pipeline_collections,4551.92,pipeline,sales 2026-12-14,,lag 1 week(s)
+base,3,2026-12-21,2026-12-21,out,ap_payments,2208.05,ap,B-772,Upland Pallets,due date
+base,3,2026-12-21,2026-12-22,in,ar_collections,8075.00,ar,INV-5067,Granite Builders,"portfolio profile, median days late"
+base,3,2026-12-21,2026-12-22,in,ar_collections,9389.17,ar,INV-5132,Juniper Auto Works,"customer profile, median days late"
+base,3,2026-12-21,2026-12-22,in,ar_collections,3671.52,ar,INV-5200,Northgate Builders,"customer profile, median days late"
+base,3,2026-12-21,2026-12-22,in,ar_collections,6968.00,ar,INV-5292,Quarry Outfitters,"customer profile, median days late"
+base,3,2026-12-21,2026-12-22,in,ar_collections,2104.61,ar,INV-5341,Saltmarsh Outfitters,"customer profile, median days late"
+base,3,2026-12-21,2026-12-22,out,ap_payments,4530.57,ap,B-739,Larkspur Office Supply,due date
+base,3,2026-12-21,2026-12-22,out,ap_payments,2718.61,ap,B-740,Larkspur Office Supply,due date
+base,3,2026-12-21,2026-12-22,out,ap_payments,2503.65,ap,B-761,Redfern Plumbing Parts,due date
+base,3,2026-12-21,2026-12-23,in,ar_collections,10272.39,ar,INV-5106,Hollow Oak Landscaping,"customer profile, median days late"
+base,3,2026-12-21,2026-12-23,in,ar_collections,3885.55,ar,INV-5332,Saltmarsh Market,"customer profile, median days late"
+base,3,2026-12-21,2026-12-23,in,ar_collections,6391.40,ar,INV-5379,Vervain Florist,"customer profile, median days late"
+base,3,2026-12-21,2026-12-23,out,ap_payments,973.53,ap,B-710,Cobalt Labels,due date
+base,3,2026-12-21,2026-12-24,in,ar_collections,1315.49,ar,INV-5189,Northgate Auto Works,"customer profile, median days late"
+base,3,2026-12-21,2026-12-24,out,ap_payments,1947.83,ap,B-716,Driftwood Safety Gear,due date
+base,3,2026-12-21,2026-12-24,out,ap_payments,2004.40,ap,B-727,Hollow Oak Fasteners,due date
+base,3,2026-12-21,2026-12-24,out,ap_payments,2382.35,ap,B-736,Kettle Plumbing Parts,due date
+base,3,2026-12-21,2026-12-24,out,ap_payments,4487.75,ap,B-748,Northgate Freight,due date
+base,3,2026-12-21,2026-12-24,out,ap_payments,1678.43,ap,B-768,Thistle Paper Goods,due date
+base,3,2026-12-21,2026-12-24,out,ap_payments,756.31,ap,B-777,Yarrow Pallets,due date
+base,3,2026-12-21,2026-12-24,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-25,Fuel cards,
+base,3,2026-12-21,2026-12-24,out,payroll,46000.00,payroll,Hourly crew 2026-12-25,Hourly crew,
+base,3,2026-12-21,2026-12-24,out,payroll_tax,3519.00,payroll,Hourly crew 2026-12-25,Hourly crew,7.65% of gross
+base,4,2026-12-28,2026-12-28,in,ar_collections,8385.02,ar,INV-5032,Cobalt Hardware,"customer profile, median days late"
+base,4,2026-12-28,2026-12-28,in,ar_collections,8233.47,ar,INV-5080,Granite Cafe,"customer profile, median days late"
+base,4,2026-12-28,2026-12-28,in,ar_collections,13024.04,ar,INV-5081,Granite Cafe,"customer profile, median days late"
+base,4,2026-12-28,2026-12-28,in,ar_collections,2500.77,ar,INV-5215,Northgate Cafe,"customer profile, median days late"
+base,4,2026-12-28,2026-12-28,in,ar_collections,1603.71,ar,INV-5216,Northgate Hardware,"portfolio profile, median days late"
+base,4,2026-12-28,2026-12-28,in,ar_collections,3298.75,ar,INV-5253,Oxbow Outfitters,"customer profile, median days late"
+base,4,2026-12-28,2026-12-28,in,ar_collections,14964.75,ar,INV-5410,Willowmere Hardware,"customer profile, median days late"
+base,4,2026-12-28,2026-12-28,in,pipeline_collections,28311.29,pipeline,sales 2026-12-07,,lag 3 week(s)
+base,4,2026-12-28,2026-12-28,in,pipeline_collections,13655.75,pipeline,sales 2026-12-14,,lag 2 week(s)
+base,4,2026-12-28,2026-12-28,in,pipeline_collections,3562.16,pipeline,sales 2026-12-21,,lag 1 week(s)
+base,4,2026-12-28,2026-12-28,out,ap_payments,1453.78,ap,B-709,Cobalt Fuel Service,due date
+base,4,2026-12-28,2026-12-28,out,ap_payments,2606.64,ap,B-711,Driftwood Chemicals,due date
+base,4,2026-12-28,2026-12-28,out,capex,68000.00,oneoff,Replacement box truck,Replacement box truck,
+base,4,2026-12-28,2026-12-29,in,ar_collections,7461.49,ar,INV-5034,Cobalt Hardware,"customer profile, median days late"
+base,4,2026-12-28,2026-12-29,in,ar_collections,4621.57,ar,INV-5319,Saltmarsh Brewing,"customer profile, median days late"
+base,4,2026-12-28,2026-12-29,in,ar_collections,2220.83,ar,INV-5354,Thistle Cafe,"customer profile, median days late"
+base,4,2026-12-28,2026-12-30,in,ar_collections,1491.36,ar,INV-5178,Millrace Outfitters,"customer profile, median days late"
+base,4,2026-12-28,2026-12-30,in,ar_collections,5608.80,ar,INV-5355,Upland Builders,"portfolio profile, median days late"
+base,4,2026-12-28,2026-12-30,in,other_receipts,650.00,recurring,Scrap metal rebate 2026-12-30,Scrap metal rebate,
+base,4,2026-12-28,2026-12-30,out,ap_payments,2748.10,ap,B-701,Birchline Packaging,due date
+base,4,2026-12-28,2026-12-31,out,ap_payments,4922.27,ap,B-707,Cobalt Fuel Service,due date
+base,4,2026-12-28,2026-12-31,out,ap_payments,2463.23,ap,B-726,Hollow Oak Fasteners,due date
+base,4,2026-12-28,2026-12-31,out,ap_payments,4458.25,ap,B-731,Juniper Electrical,due date
+base,4,2026-12-28,2026-12-31,out,ap_payments,4158.80,ap,B-737,Kettle Tooling,due date
+base,4,2026-12-28,2026-12-31,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-01,Fuel cards,
+base,4,2026-12-28,2026-12-31,out,payroll,31000.00,payroll,Salaried staff 2026-12-31,Salaried staff,
+base,4,2026-12-28,2026-12-31,out,payroll,18000.00,oneoff,Year-end bonuses,Year-end bonuses,
+base,4,2026-12-28,2026-12-31,out,payroll_tax,2371.50,payroll,Salaried staff 2026-12-31,Salaried staff,7.65% of gross
+base,4,2026-12-28,2026-12-31,out,rent,14500.00,recurring,Warehouse lease 2027-01-01,Warehouse lease,
+base,4,2026-12-28,2026-12-31,out,subscriptions,420.00,recurring,Accounting software 2027-01-03,Accounting software,
+base,4,2026-12-28,2026-12-31,out,subscriptions,610.00,recurring,Phones and internet 2026-12-31,Phones and internet,
+base,5,2027-01-04,2027-01-04,in,ar_collections,6524.45,ar,INV-5042,Cobalt Landscaping,"customer profile, median days late"
+base,5,2027-01-04,2027-01-04,in,ar_collections,5925.03,ar,INV-5105,Hollow Oak Landscaping,"customer profile, median days late"
+base,5,2027-01-04,2027-01-04,in,ar_collections,2298.79,ar,INV-5226,Oxbow Builders,"customer profile, median days late"
+base,5,2027-01-04,2027-01-04,in,ar_collections,5177.87,ar,INV-5238,Oxbow Dental Studio,"customer profile, median days late"
+base,5,2027-01-04,2027-01-04,in,ar_collections,1399.63,ar,INV-5277,Pinecrest Print Shop,"customer profile, median days late"
+base,5,2027-01-04,2027-01-04,in,ar_collections,1057.71,ar,INV-5311,Redfern Property Care,"customer profile, median days late"
+base,5,2027-01-04,2027-01-04,in,ar_collections,12600.34,ar,INV-5357,Upland Builders,"portfolio profile, median days late"
+base,5,2027-01-04,2027-01-04,in,ar_collections,5265.16,ar,INV-5409,Willowmere Hardware,"customer profile, median days late"
+base,5,2027-01-04,2027-01-04,in,pipeline_collections,28311.29,pipeline,sales 2026-12-07,,lag 4 week(s)
+base,5,2027-01-04,2027-01-04,in,pipeline_collections,27311.49,pipeline,sales 2026-12-14,,lag 3 week(s)
+base,5,2027-01-04,2027-01-04,in,pipeline_collections,10686.48,pipeline,sales 2026-12-21,,lag 2 week(s)
+base,5,2027-01-04,2027-01-04,in,pipeline_collections,3383.75,pipeline,sales 2026-12-28,,lag 1 week(s)
+base,5,2027-01-04,2027-01-04,out,ap_payments,3944.49,ap,B-713,Driftwood Chemicals,due date
+base,5,2027-01-04,2027-01-04,out,forecast_purchases,33973.55,pipeline,purchases 2026-12-07,,
+base,5,2027-01-04,2027-01-05,in,ar_collections,7304.60,ar,INV-5370,Vervain Auto Works,"customer profile, median days late"
+base,5,2027-01-04,2027-01-05,out,ap_payments,1984.03,ap,B-730,Juniper Electrical,due date
+base,5,2027-01-04,2027-01-05,out,insurance,9800.00,recurring,General liability insurance 2027-01-05,General liability insurance,
+base,5,2027-01-04,2027-01-06,in,ar_collections,2348.82,ar,INV-5176,Millrace Outfitters,"customer profile, median days late"
+base,5,2027-01-04,2027-01-06,out,ap_payments,1208.57,ap,B-732,Juniper Electrical,due date
+base,5,2027-01-04,2027-01-06,out,ap_payments,1485.19,ap,B-771,Upland Pallets,due date
+base,5,2027-01-04,2027-01-07,in,ar_collections,8164.04,ar,INV-5064,Fernhill Hardware,"customer profile, median days late"
+base,5,2027-01-04,2027-01-08,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-08,Fuel cards,
+base,5,2027-01-04,2027-01-08,out,payroll,46000.00,payroll,Hourly crew 2027-01-08,Hourly crew,
+base,5,2027-01-04,2027-01-08,out,payroll_tax,3519.00,payroll,Hourly crew 2027-01-08,Hourly crew,7.65% of gross
+base,5,2027-01-04,2027-01-08,out,subscriptions,890.00,recurring,Inventory system 2027-01-10,Inventory system,
+base,5,2027-01-04,2027-01-10,out,revolver_interest,32.60,revolver,interest week 5,Revolver,8.5% on 20000
+base,6,2027-01-11,2027-01-11,in,ar_collections,2658.34,ar,INV-5312,Redfern Property Care,"customer profile, median days late"
+base,6,2027-01-11,2027-01-11,in,pipeline_collections,14155.64,pipeline,sales 2026-12-07,,lag 5 week(s)
+base,6,2027-01-11,2027-01-11,in,pipeline_collections,27311.49,pipeline,sales 2026-12-14,,lag 4 week(s)
+base,6,2027-01-11,2027-01-11,in,pipeline_collections,21372.95,pipeline,sales 2026-12-21,,lag 3 week(s)
+base,6,2027-01-11,2027-01-11,in,pipeline_collections,10151.25,pipeline,sales 2026-12-28,,lag 2 week(s)
+base,6,2027-01-11,2027-01-11,in,pipeline_collections,4654.13,pipeline,sales 2027-01-04,,lag 1 week(s)
+base,6,2027-01-11,2027-01-11,out,forecast_purchases,32773.79,pipeline,purchases 2026-12-14,,
+base,6,2027-01-11,2027-01-12,in,ar_collections,3786.63,ar,INV-5224,Oxbow Builders,"customer profile, median days late"
+base,6,2027-01-11,2027-01-13,in,ar_collections,7905.98,ar,INV-5418,Willowmere Print Shop,"customer profile, median days late"
+base,6,2027-01-11,2027-01-13,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-01-13,Scrap metal rebate,
+base,6,2027-01-11,2027-01-13,out,ap_payments,2529.95,ap,B-769,Upland Pallets,due date
+base,6,2027-01-11,2027-01-14,in,ar_collections,1842.82,ar,INV-5190,Northgate Auto Works,"customer profile, median days late"
+base,6,2027-01-11,2027-01-14,in,ar_collections,3122.13,ar,INV-5320,Saltmarsh Brewing,"customer profile, median days late"
+base,6,2027-01-11,2027-01-15,in,ar_collections,9652.41,ar,INV-5094,Hollow Oak Bakery,"customer profile, median days late"
+base,6,2027-01-11,2027-01-15,in,ar_collections,6796.71,ar,INV-5302,Redfern Florist,"customer profile, median days late"
+base,6,2027-01-11,2027-01-15,out,ap_payments,3408.13,ap,B-702,Birchline Packaging,due date
+base,6,2027-01-11,2027-01-15,out,ap_payments,2785.02,ap,B-703,Birchline Packaging,due date
+base,6,2027-01-11,2027-01-15,out,ap_payments,796.00,ap,B-724,Hollow Oak Fasteners,due date
+base,6,2027-01-11,2027-01-15,out,ap_payments,4342.70,ap,B-733,Juniper Electrical,due date
+base,6,2027-01-11,2027-01-15,out,ap_payments,663.75,ap,B-752,Quarry Office Supply,due date
+base,6,2027-01-11,2027-01-15,out,debt_service,3200.00,recurring,Forklift loan 2027-01-15,Forklift loan,
+base,6,2027-01-11,2027-01-15,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-15,Fuel cards,
+base,6,2027-01-11,2027-01-15,out,payroll,31000.00,payroll,Salaried staff 2027-01-15,Salaried staff,
+base,6,2027-01-11,2027-01-15,out,payroll_tax,2371.50,payroll,Salaried staff 2027-01-15,Salaried staff,7.65% of gross
+base,6,2027-01-11,2027-01-15,out,taxes,26000.00,recurring,Estimated income tax 2027-01-15,Estimated income tax,
+base,6,2027-01-11,2027-01-17,out,revolver_interest,32.60,revolver,interest week 6,Revolver,8.5% on 20000
+base,7,2027-01-18,2027-01-19,in,ar_collections,6893.98,ar,INV-5043,Cobalt Landscaping,"customer profile, median days late"
+base,7,2027-01-18,2027-01-19,in,ar_collections,1631.57,ar,INV-5188,Northgate Auto Works,"customer profile, median days late"
+base,7,2027-01-18,2027-01-19,in,ar_collections,1629.95,ar,INV-5361,Upland Fitness,"customer profile, median days late"
+base,7,2027-01-18,2027-01-19,in,ar_collections,5800.46,ar,INV-5420,Willowmere Print Shop,"customer profile, median days late"
+base,7,2027-01-18,2027-01-19,in,pipeline_collections,4718.55,pipeline,sales 2026-12-07,,lag 6 week(s)
+base,7,2027-01-18,2027-01-19,in,pipeline_collections,13655.75,pipeline,sales 2026-12-14,,lag 5 week(s)
+base,7,2027-01-18,2027-01-19,in,pipeline_collections,21372.95,pipeline,sales 2026-12-21,,lag 4 week(s)
+base,7,2027-01-18,2027-01-19,in,pipeline_collections,20302.51,pipeline,sales 2026-12-28,,lag 3 week(s)
+base,7,2027-01-18,2027-01-19,in,pipeline_collections,13962.38,pipeline,sales 2027-01-04,,lag 2 week(s)
+base,7,2027-01-18,2027-01-19,in,pipeline_collections,4472.17,pipeline,sales 2027-01-11,,lag 1 week(s)
+base,7,2027-01-18,2027-01-19,out,ap_payments,4243.64,ap,B-725,Hollow Oak Fasteners,due date
+base,7,2027-01-18,2027-01-19,out,forecast_purchases,25647.54,pipeline,purchases 2026-12-21,,
+base,7,2027-01-18,2027-01-20,in,ar_collections,4865.26,ar,INV-5254,Oxbow Outfitters,"customer profile, median days late"
+base,7,2027-01-18,2027-01-20,out,debt_service,1150.00,recurring,Delivery van loan 2027-01-20,Delivery van loan,
+base,7,2027-01-18,2027-01-21,in,ar_collections,3216.99,ar,INV-5225,Oxbow Builders,"customer profile, median days late"
+base,7,2027-01-18,2027-01-21,out,ap_payments,2493.28,ap,B-705,Birchline Pallets,due date
+base,7,2027-01-18,2027-01-22,in,ar_collections,5046.56,ar,INV-5146,Larkspur Market,"customer profile, median days late"
+base,7,2027-01-18,2027-01-22,in,other_receipts,12400.00,oneoff,Insurance claim settlement,Insurance claim settlement,
+base,7,2027-01-18,2027-01-22,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-22,Fuel cards,
+base,7,2027-01-18,2027-01-22,out,payroll,46000.00,payroll,Hourly crew 2027-01-22,Hourly crew,
+base,7,2027-01-18,2027-01-22,out,payroll_tax,3519.00,payroll,Hourly crew 2027-01-22,Hourly crew,7.65% of gross
+base,7,2027-01-18,2027-01-24,out,revolver_interest,31.49,revolver,interest week 7,Revolver,8.5% on 19318.67
+base,8,2027-01-25,2027-01-25,in,ar_collections,6285.83,ar,INV-5301,Redfern Florist,"customer profile, median days late"
+base,8,2027-01-25,2027-01-25,in,pipeline_collections,4551.91,pipeline,sales 2026-12-14,,lag 6 week(s)
+base,8,2027-01-25,2027-01-25,in,pipeline_collections,10686.48,pipeline,sales 2026-12-21,,lag 5 week(s)
+base,8,2027-01-25,2027-01-25,in,pipeline_collections,20302.50,pipeline,sales 2026-12-28,,lag 4 week(s)
+base,8,2027-01-25,2027-01-25,in,pipeline_collections,27924.75,pipeline,sales 2027-01-04,,lag 3 week(s)
+base,8,2027-01-25,2027-01-25,in,pipeline_collections,13416.51,pipeline,sales 2027-01-11,,lag 2 week(s)
+base,8,2027-01-25,2027-01-25,in,pipeline_collections,4121.46,pipeline,sales 2027-01-18,,lag 1 week(s)
+base,8,2027-01-25,2027-01-25,out,forecast_purchases,24363.00,pipeline,purchases 2026-12-28,,
+base,8,2027-01-25,2027-01-27,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-01-27,Scrap metal rebate,
+base,8,2027-01-25,2027-01-28,in,ar_collections,8351.81,ar,INV-5033,Cobalt Hardware,"customer profile, median days late"
+base,8,2027-01-25,2027-01-28,in,ar_collections,6027.92,ar,INV-5396,Vervain Print Shop,"customer profile, median days late"
+base,8,2027-01-25,2027-01-29,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-29,Fuel cards,
+base,8,2027-01-25,2027-01-29,out,payroll,31000.00,payroll,Salaried staff 2027-01-31,Salaried staff,
+base,8,2027-01-25,2027-01-29,out,payroll_tax,2371.50,payroll,Salaried staff 2027-01-31,Salaried staff,7.65% of gross
+base,8,2027-01-25,2027-01-29,out,subscriptions,610.00,recurring,Phones and internet 2027-01-31,Phones and internet,
+base,9,2027-02-01,2027-02-01,in,ar_collections,3159.91,ar,INV-5362,Upland Fitness,"customer profile, median days late"
+base,9,2027-02-01,2027-02-01,in,pipeline_collections,3562.16,pipeline,sales 2026-12-21,,lag 6 week(s)
+base,9,2027-02-01,2027-02-01,in,pipeline_collections,10151.25,pipeline,sales 2026-12-28,,lag 5 week(s)
+base,9,2027-02-01,2027-02-01,in,pipeline_collections,27924.75,pipeline,sales 2027-01-04,,lag 4 week(s)
+base,9,2027-02-01,2027-02-01,in,pipeline_collections,26833.02,pipeline,sales 2027-01-11,,lag 3 week(s)
+base,9,2027-02-01,2027-02-01,in,pipeline_collections,12364.39,pipeline,sales 2027-01-18,,lag 2 week(s)
+base,9,2027-02-01,2027-02-01,in,pipeline_collections,4412.98,pipeline,sales 2027-01-25,,lag 1 week(s)
+base,9,2027-02-01,2027-02-01,out,forecast_purchases,33509.70,pipeline,purchases 2027-01-04,,
+base,9,2027-02-01,2027-02-01,out,rent,14500.00,recurring,Warehouse lease 2027-02-01,Warehouse lease,
+base,9,2027-02-01,2027-02-02,in,ar_collections,5644.08,ar,INV-5419,Willowmere Print Shop,"customer profile, median days late"
+base,9,2027-02-01,2027-02-03,out,subscriptions,420.00,recurring,Accounting software 2027-02-03,Accounting software,
+base,9,2027-02-01,2027-02-04,in,ar_collections,5127.65,ar,INV-5303,Redfern Florist,"customer profile, median days late"
+base,9,2027-02-01,2027-02-05,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-05,Fuel cards,
+base,9,2027-02-01,2027-02-05,out,payroll,46000.00,payroll,Hourly crew 2027-02-05,Hourly crew,
+base,9,2027-02-01,2027-02-05,out,payroll_tax,3519.00,payroll,Hourly crew 2027-02-05,Hourly crew,7.65% of gross
+base,10,2027-02-08,2027-02-08,in,pipeline_collections,3383.75,pipeline,sales 2026-12-28,,lag 6 week(s)
+base,10,2027-02-08,2027-02-08,in,pipeline_collections,13962.37,pipeline,sales 2027-01-04,,lag 5 week(s)
+base,10,2027-02-08,2027-02-08,in,pipeline_collections,26833.02,pipeline,sales 2027-01-11,,lag 4 week(s)
+base,10,2027-02-08,2027-02-08,in,pipeline_collections,24728.78,pipeline,sales 2027-01-18,,lag 3 week(s)
+base,10,2027-02-08,2027-02-08,in,pipeline_collections,13238.95,pipeline,sales 2027-01-25,,lag 2 week(s)
+base,10,2027-02-08,2027-02-08,in,pipeline_collections,4501.28,pipeline,sales 2027-02-01,,lag 1 week(s)
+base,10,2027-02-08,2027-02-08,out,forecast_purchases,32199.62,pipeline,purchases 2027-01-11,,
+base,10,2027-02-08,2027-02-10,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-02-10,Scrap metal rebate,
+base,10,2027-02-08,2027-02-10,out,capex,21500.00,oneoff,Racking upgrade,Racking upgrade,
+base,10,2027-02-08,2027-02-10,out,subscriptions,890.00,recurring,Inventory system 2027-02-10,Inventory system,
+base,10,2027-02-08,2027-02-12,out,debt_service,3200.00,recurring,Forklift loan 2027-02-15,Forklift loan,
+base,10,2027-02-08,2027-02-12,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-12,Fuel cards,
+base,10,2027-02-08,2027-02-12,out,payroll,31000.00,payroll,Salaried staff 2027-02-15,Salaried staff,
+base,10,2027-02-08,2027-02-12,out,payroll_tax,2371.50,payroll,Salaried staff 2027-02-15,Salaried staff,7.65% of gross
+base,11,2027-02-15,2027-02-16,in,pipeline_collections,4654.12,pipeline,sales 2027-01-04,,lag 6 week(s)
+base,11,2027-02-15,2027-02-16,in,pipeline_collections,13416.51,pipeline,sales 2027-01-11,,lag 5 week(s)
+base,11,2027-02-15,2027-02-16,in,pipeline_collections,24728.77,pipeline,sales 2027-01-18,,lag 4 week(s)
+base,11,2027-02-15,2027-02-16,in,pipeline_collections,26477.89,pipeline,sales 2027-01-25,,lag 3 week(s)
+base,11,2027-02-15,2027-02-16,in,pipeline_collections,13503.84,pipeline,sales 2027-02-01,,lag 2 week(s)
+base,11,2027-02-15,2027-02-16,in,pipeline_collections,4145.82,pipeline,sales 2027-02-08,,lag 1 week(s)
+base,11,2027-02-15,2027-02-16,out,forecast_purchases,29674.53,pipeline,purchases 2027-01-18,,
+base,11,2027-02-15,2027-02-19,out,debt_service,1150.00,recurring,Delivery van loan 2027-02-20,Delivery van loan,
+base,11,2027-02-15,2027-02-19,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-19,Fuel cards,
+base,11,2027-02-15,2027-02-19,out,payroll,46000.00,payroll,Hourly crew 2027-02-19,Hourly crew,
+base,11,2027-02-15,2027-02-19,out,payroll_tax,3519.00,payroll,Hourly crew 2027-02-19,Hourly crew,7.65% of gross
+base,12,2027-02-22,2027-02-22,in,pipeline_collections,4472.17,pipeline,sales 2027-01-11,,lag 6 week(s)
+base,12,2027-02-22,2027-02-22,in,pipeline_collections,12364.39,pipeline,sales 2027-01-18,,lag 5 week(s)
+base,12,2027-02-22,2027-02-22,in,pipeline_collections,26477.89,pipeline,sales 2027-01-25,,lag 4 week(s)
+base,12,2027-02-22,2027-02-22,in,pipeline_collections,27007.69,pipeline,sales 2027-02-01,,lag 3 week(s)
+base,12,2027-02-22,2027-02-22,in,pipeline_collections,12437.45,pipeline,sales 2027-02-08,,lag 2 week(s)
+base,12,2027-02-22,2027-02-22,in,pipeline_collections,4325.38,pipeline,sales 2027-02-15,,lag 1 week(s)
+base,12,2027-02-22,2027-02-22,out,forecast_purchases,31773.47,pipeline,purchases 2027-01-25,,
+base,12,2027-02-22,2027-02-24,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-02-24,Scrap metal rebate,
+base,12,2027-02-22,2027-02-26,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-26,Fuel cards,
+base,12,2027-02-22,2027-02-26,out,payroll,31000.00,payroll,Salaried staff 2027-02-28,Salaried staff,
+base,12,2027-02-22,2027-02-26,out,payroll_tax,2371.50,payroll,Salaried staff 2027-02-28,Salaried staff,7.65% of gross
+base,12,2027-02-22,2027-02-26,out,subscriptions,610.00,recurring,Phones and internet 2027-02-28,Phones and internet,
+base,13,2027-03-01,2027-03-01,in,pipeline_collections,4121.46,pipeline,sales 2027-01-18,,lag 6 week(s)
+base,13,2027-03-01,2027-03-01,in,pipeline_collections,13238.94,pipeline,sales 2027-01-25,,lag 5 week(s)
+base,13,2027-03-01,2027-03-01,in,pipeline_collections,27007.68,pipeline,sales 2027-02-01,,lag 4 week(s)
+base,13,2027-03-01,2027-03-01,in,pipeline_collections,24874.90,pipeline,sales 2027-02-08,,lag 3 week(s)
+base,13,2027-03-01,2027-03-01,in,pipeline_collections,12976.13,pipeline,sales 2027-02-15,,lag 2 week(s)
+base,13,2027-03-01,2027-03-01,in,pipeline_collections,4585.78,pipeline,sales 2027-02-22,,lag 1 week(s)
+base,13,2027-03-01,2027-03-01,out,forecast_purchases,32409.22,pipeline,purchases 2027-02-01,,
+base,13,2027-03-01,2027-03-01,out,rent,14500.00,recurring,Warehouse lease 2027-03-01,Warehouse lease,
+base,13,2027-03-01,2027-03-03,out,subscriptions,420.00,recurring,Accounting software 2027-03-03,Accounting software,
+base,13,2027-03-01,2027-03-05,out,other_disbursements,2300.00,recurring,Fuel cards 2027-03-05,Fuel cards,
+base,13,2027-03-01,2027-03-05,out,payroll,46000.00,payroll,Hourly crew 2027-03-05,Hourly crew,
+base,13,2027-03-01,2027-03-05,out,payroll_tax,3519.00,payroll,Hourly crew 2027-03-05,Hourly crew,7.65% of gross
+downside,1,2026-12-07,2026-12-07,in,ar_collections,1654.63,ar,INV-5006,Birchline Builders,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,2806.09,ar,INV-5012,Birchline Hardware,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,3112.37,ar,INV-5023,Cobalt Dental Studio,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,2132.45,ar,INV-5024,Cobalt Dental Studio,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,1423.25,ar,INV-5050,Fernhill Builders,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,6845.68,ar,INV-5065,Fernhill Hardware,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,4110.17,ar,INV-5066,Granite Builders,"portfolio profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,10753.35,ar,INV-5068,Granite Builders,"portfolio profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,7468.14,ar,INV-5130,Juniper Auto Works,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,7268.37,ar,INV-5131,Juniper Auto Works,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,4140.97,ar,INV-5160,Larkspur Veterinary,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,15059.90,ar,INV-5161,Larkspur Veterinary,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,9690.39,ar,INV-5162,Larkspur Veterinary,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,3712.61,ar,INV-5262,Oxbow Print Shop,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,2638.78,ar,INV-5278,Pinecrest Print Shop,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,in,ar_collections,7242.23,ar,INV-5293,Quarry Outfitters,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,3277.94,ap,B-712,Driftwood Chemicals,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,4395.32,ap,B-714,Driftwood Safety Gear,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,1097.62,ap,B-715,Driftwood Safety Gear,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,3491.23,ap,B-720,Elmstead Fasteners,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,1823.76,ap,B-722,Fernhill Office Supply,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,932.42,ap,B-723,Fernhill Office Supply,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,1283.32,ap,B-741,Larkspur Office Supply,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,974.32,ap,B-742,Millrace Packaging,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,4027.99,ap,B-751,Oxbow Pallets,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,3548.04,ap,B-759,Redfern Fuel Service,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,2448.60,ap,B-763,Saltmarsh Labels,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,3459.98,ap,B-764,Saltmarsh Labels,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,3403.42,ap,B-766,Thistle Paper Goods,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,3816.37,ap,B-767,Thistle Paper Goods,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,2729.31,ap,B-773,Willowmere Labels,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,3451.70,ap,B-775,Willowmere Labels,"past due, paid now"
+downside,1,2026-12-07,2026-12-07,out,ap_payments,1312.87,ap,B-776,Willowmere Labels,"past due, paid now"
+downside,1,2026-12-07,2026-12-08,in,ar_collections,5151.57,ar,INV-5261,Oxbow Print Shop,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-08,out,ap_payments,2308.19,ap,B-760,Redfern Plumbing Parts,due date
+downside,1,2026-12-07,2026-12-09,in,ar_collections,2030.82,ar,INV-5260,Oxbow Print Shop,"customer profile, p75 days late"
+downside,1,2026-12-07,2026-12-09,out,ap_payments,4323.82,ap,B-718,Elmstead Fasteners,due date
+downside,1,2026-12-07,2026-12-09,out,ap_payments,2161.99,ap,B-757,Quarry Paper Goods,due date
+downside,1,2026-12-07,2026-12-09,out,ap_payments,799.30,ap,B-765,Saltmarsh Labels,due date
+downside,1,2026-12-07,2026-12-10,out,subscriptions,890.00,recurring,Inventory system 2026-12-10,Inventory system,
+downside,1,2026-12-07,2026-12-11,out,ap_payments,3924.29,ap,B-704,Birchline Pallets,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,1767.06,ap,B-706,Cobalt Fuel Service,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,626.73,ap,B-717,Driftwood Safety Gear,"early pay, discount taken"
+downside,1,2026-12-07,2026-12-11,out,ap_payments,3660.73,ap,B-719,Elmstead Fasteners,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,692.13,ap,B-721,Fernhill Office Supply,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,4992.14,ap,B-738,Larkspur Office Supply,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,1428.86,ap,B-743,Millrace Safety Gear,"early pay, discount taken"
+downside,1,2026-12-07,2026-12-11,out,ap_payments,2826.82,ap,B-744,Millrace Steel Stock,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,1788.69,ap,B-746,Millrace Steel Stock,"early pay, discount taken"
+downside,1,2026-12-07,2026-12-11,out,ap_payments,4621.42,ap,B-747,Millrace Steel Stock,"early pay, discount taken"
+downside,1,2026-12-07,2026-12-11,out,ap_payments,4040.60,ap,B-750,Oxbow Pallets,"early pay, discount taken"
+downside,1,2026-12-07,2026-12-11,out,ap_payments,4522.03,ap,B-762,Saltmarsh Labels,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,3307.83,ap,B-770,Upland Pallets,due date
+downside,1,2026-12-07,2026-12-11,out,ap_payments,1865.44,ap,B-774,Willowmere Labels,due date
+downside,1,2026-12-07,2026-12-11,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-11,Fuel cards,
+downside,1,2026-12-07,2026-12-11,out,payroll,46000.00,payroll,Hourly crew 2026-12-11,Hourly crew,
+downside,1,2026-12-07,2026-12-11,out,payroll_tax,3519.00,payroll,Hourly crew 2026-12-11,Hourly crew,7.65% of gross
+downside,1,2026-12-07,2026-12-13,out,revolver_interest,65.21,revolver,interest week 1,Revolver,8.5% on 40000
+downside,2,2026-12-14,2026-12-14,in,ar_collections,2873.69,ar,INV-5201,Northgate Builders,"customer profile, p75 days late"
+downside,2,2026-12-14,2026-12-14,in,ar_collections,1634.74,ar,INV-5353,Thistle Cafe,"customer profile, p75 days late"
+downside,2,2026-12-14,2026-12-14,in,pipeline_collections,3810.23,pipeline,sales 2026-12-07,,lag 1 week(s)
+downside,2,2026-12-14,2026-12-14,out,ap_payments,3151.30,ap,B-753,Quarry Office Supply,due date
+downside,2,2026-12-14,2026-12-14,out,ap_payments,5099.48,ap,B-758,Redfern Fuel Service,due date
+downside,2,2026-12-14,2026-12-15,in,ar_collections,4506.85,ar,INV-5380,Vervain Florist,"customer profile, p75 days late"
+downside,2,2026-12-14,2026-12-15,out,ap_payments,622.56,ap,B-745,Millrace Steel Stock,due date
+downside,2,2026-12-14,2026-12-15,out,ap_payments,3009.56,ap,B-749,Oxbow Pallets,due date
+downside,2,2026-12-14,2026-12-15,out,debt_service,3200.00,recurring,Forklift loan 2026-12-15,Forklift loan,
+downside,2,2026-12-14,2026-12-15,out,payroll,31000.00,payroll,Salaried staff 2026-12-15,Salaried staff,
+downside,2,2026-12-14,2026-12-15,out,payroll_tax,2371.50,payroll,Salaried staff 2026-12-15,Salaried staff,7.65% of gross
+downside,2,2026-12-14,2026-12-16,in,ar_collections,2613.53,ar,INV-5202,Northgate Builders,"customer profile, p75 days late"
+downside,2,2026-12-14,2026-12-16,in,other_receipts,650.00,recurring,Scrap metal rebate 2026-12-16,Scrap metal rebate,
+downside,2,2026-12-14,2026-12-16,out,ap_payments,1740.76,ap,B-735,Kettle Plumbing Parts,due date
+downside,2,2026-12-14,2026-12-16,out,ap_payments,3406.85,ap,B-756,Quarry Paper Goods,"early pay, discount taken"
+downside,2,2026-12-14,2026-12-18,in,ar_collections,7178.11,ar,INV-5369,Vervain Auto Works,"customer profile, p75 days late"
+downside,2,2026-12-14,2026-12-18,out,ap_payments,2566.61,ap,B-708,Cobalt Fuel Service,due date
+downside,2,2026-12-14,2026-12-18,out,ap_payments,2765.40,ap,B-728,Hollow Oak Labels,due date
+downside,2,2026-12-14,2026-12-18,out,ap_payments,3908.99,ap,B-729,Hollow Oak Labels,"early pay, discount taken"
+downside,2,2026-12-14,2026-12-18,out,ap_payments,4403.16,ap,B-734,Juniper Safety Gear,due date
+downside,2,2026-12-14,2026-12-18,out,debt_service,1150.00,recurring,Delivery van loan 2026-12-20,Delivery van loan,
+downside,2,2026-12-14,2026-12-18,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-18,Fuel cards,
+downside,3,2026-12-21,2026-12-21,in,ar_collections,3196.45,ar,INV-5140,Larkspur Dental Studio,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-21,in,ar_collections,767.81,ar,INV-5177,Millrace Outfitters,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-21,in,ar_collections,1218.19,ar,INV-5217,Northgate Hardware,"portfolio profile, p75 days late"
+downside,3,2026-12-21,2026-12-21,in,ar_collections,4723.60,ar,INV-5331,Saltmarsh Market,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-21,in,ar_collections,6040.86,ar,INV-5356,Upland Builders,"portfolio profile, p75 days late"
+downside,3,2026-12-21,2026-12-21,in,ar_collections,2769.28,ar,INV-5395,Vervain Print Shop,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-21,in,pipeline_collections,11430.68,pipeline,sales 2026-12-07,,lag 2 week(s)
+downside,3,2026-12-21,2026-12-21,in,pipeline_collections,3675.67,pipeline,sales 2026-12-14,,lag 1 week(s)
+downside,3,2026-12-21,2026-12-21,out,ap_payments,2208.05,ap,B-772,Upland Pallets,due date
+downside,3,2026-12-21,2026-12-22,in,ar_collections,6120.17,ar,INV-5120,Ironleaf Hardware,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-22,in,ar_collections,6619.60,ar,INV-5292,Quarry Outfitters,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-22,out,ap_payments,4530.57,ap,B-739,Larkspur Office Supply,due date
+downside,3,2026-12-21,2026-12-22,out,ap_payments,2718.61,ap,B-740,Larkspur Office Supply,due date
+downside,3,2026-12-21,2026-12-22,out,ap_payments,2503.65,ap,B-761,Redfern Plumbing Parts,due date
+downside,3,2026-12-21,2026-12-23,in,ar_collections,2098.90,ar,INV-5049,Fernhill Builders,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-23,in,ar_collections,5724.11,ar,INV-5082,Granite Cafe,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-23,out,ap_payments,973.53,ap,B-710,Cobalt Labels,due date
+downside,3,2026-12-21,2026-12-24,in,ar_collections,3487.94,ar,INV-5200,Northgate Builders,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-24,in,ar_collections,1999.38,ar,INV-5341,Saltmarsh Outfitters,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-24,in,ar_collections,6071.83,ar,INV-5379,Vervain Florist,"customer profile, p75 days late"
+downside,3,2026-12-21,2026-12-24,out,ap_payments,1947.83,ap,B-716,Driftwood Safety Gear,due date
+downside,3,2026-12-21,2026-12-24,out,ap_payments,2004.40,ap,B-727,Hollow Oak Fasteners,due date
+downside,3,2026-12-21,2026-12-24,out,ap_payments,2382.35,ap,B-736,Kettle Plumbing Parts,due date
+downside,3,2026-12-21,2026-12-24,out,ap_payments,4487.75,ap,B-748,Northgate Freight,due date
+downside,3,2026-12-21,2026-12-24,out,ap_payments,1678.43,ap,B-768,Thistle Paper Goods,due date
+downside,3,2026-12-21,2026-12-24,out,ap_payments,756.31,ap,B-777,Yarrow Pallets,due date
+downside,3,2026-12-21,2026-12-24,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-25,Fuel cards,
+downside,3,2026-12-21,2026-12-24,out,payroll,46000.00,payroll,Hourly crew 2026-12-25,Hourly crew,
+downside,3,2026-12-21,2026-12-24,out,payroll_tax,3519.00,payroll,Hourly crew 2026-12-25,Hourly crew,7.65% of gross
+downside,3,2026-12-21,2026-12-27,out,revolver_interest,24.45,revolver,interest week 3,Revolver,8.5% on 15000
+downside,4,2026-12-28,2026-12-28,in,ar_collections,7965.77,ar,INV-5032,Cobalt Hardware,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-28,in,ar_collections,9758.77,ar,INV-5106,Hollow Oak Landscaping,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-28,in,ar_collections,8919.71,ar,INV-5132,Juniper Auto Works,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-28,in,ar_collections,2375.73,ar,INV-5215,Northgate Cafe,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-28,in,ar_collections,3691.27,ar,INV-5332,Saltmarsh Market,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-28,in,ar_collections,14216.51,ar,INV-5410,Willowmere Hardware,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-28,in,pipeline_collections,22861.37,pipeline,sales 2026-12-07,,lag 3 week(s)
+downside,4,2026-12-28,2026-12-28,in,pipeline_collections,11027.02,pipeline,sales 2026-12-14,,lag 2 week(s)
+downside,4,2026-12-28,2026-12-28,in,pipeline_collections,2876.45,pipeline,sales 2026-12-21,,lag 1 week(s)
+downside,4,2026-12-28,2026-12-28,out,ap_payments,1453.78,ap,B-709,Cobalt Fuel Service,due date
+downside,4,2026-12-28,2026-12-28,out,ap_payments,2606.64,ap,B-711,Driftwood Chemicals,due date
+downside,4,2026-12-28,2026-12-28,out,capex,68000.00,oneoff,Replacement box truck,Replacement box truck,
+downside,4,2026-12-28,2026-12-29,in,ar_collections,1249.72,ar,INV-5189,Northgate Auto Works,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-29,in,ar_collections,3133.81,ar,INV-5253,Oxbow Outfitters,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-30,in,ar_collections,7088.42,ar,INV-5034,Cobalt Hardware,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-30,in,ar_collections,12372.84,ar,INV-5081,Granite Cafe,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-30,in,ar_collections,2109.79,ar,INV-5354,Thistle Cafe,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-30,in,other_receipts,650.00,recurring,Scrap metal rebate 2026-12-30,Scrap metal rebate,
+downside,4,2026-12-28,2026-12-30,out,ap_payments,2748.10,ap,B-701,Birchline Packaging,due date
+downside,4,2026-12-28,2026-12-31,in,ar_collections,4390.49,ar,INV-5319,Saltmarsh Brewing,"customer profile, p75 days late"
+downside,4,2026-12-28,2026-12-31,out,ap_payments,4922.27,ap,B-707,Cobalt Fuel Service,due date
+downside,4,2026-12-28,2026-12-31,out,ap_payments,2463.23,ap,B-726,Hollow Oak Fasteners,due date
+downside,4,2026-12-28,2026-12-31,out,ap_payments,4458.25,ap,B-731,Juniper Electrical,due date
+downside,4,2026-12-28,2026-12-31,out,ap_payments,4158.80,ap,B-737,Kettle Tooling,due date
+downside,4,2026-12-28,2026-12-31,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-01,Fuel cards,
+downside,4,2026-12-28,2026-12-31,out,payroll,31000.00,payroll,Salaried staff 2026-12-31,Salaried staff,
+downside,4,2026-12-28,2026-12-31,out,payroll,18000.00,oneoff,Year-end bonuses,Year-end bonuses,
+downside,4,2026-12-28,2026-12-31,out,payroll_tax,2371.50,payroll,Salaried staff 2026-12-31,Salaried staff,7.65% of gross
+downside,4,2026-12-28,2026-12-31,out,rent,14500.00,recurring,Warehouse lease 2027-01-01,Warehouse lease,
+downside,4,2026-12-28,2026-12-31,out,subscriptions,420.00,recurring,Accounting software 2027-01-03,Accounting software,
+downside,4,2026-12-28,2026-12-31,out,subscriptions,610.00,recurring,Phones and internet 2026-12-31,Phones and internet,
+downside,4,2026-12-28,2027-01-03,out,revolver_interest,40.75,revolver,interest week 4,Revolver,8.5% on 25000
+downside,5,2027-01-04,2027-01-04,in,ar_collections,7671.25,ar,INV-5067,Granite Builders,"portfolio profile, p75 days late"
+downside,5,2027-01-04,2027-01-04,in,ar_collections,7821.80,ar,INV-5080,Granite Cafe,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-04,in,ar_collections,1416.79,ar,INV-5178,Millrace Outfitters,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-04,in,ar_collections,2183.85,ar,INV-5226,Oxbow Builders,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-04,in,ar_collections,1329.65,ar,INV-5277,Pinecrest Print Shop,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-04,in,ar_collections,5001.90,ar,INV-5409,Willowmere Hardware,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-04,in,pipeline_collections,22861.36,pipeline,sales 2026-12-07,,lag 4 week(s)
+downside,5,2027-01-04,2027-01-04,in,pipeline_collections,22054.03,pipeline,sales 2026-12-14,,lag 3 week(s)
+downside,5,2027-01-04,2027-01-04,in,pipeline_collections,8629.33,pipeline,sales 2026-12-21,,lag 2 week(s)
+downside,5,2027-01-04,2027-01-04,in,pipeline_collections,2732.38,pipeline,sales 2026-12-28,,lag 1 week(s)
+downside,5,2027-01-04,2027-01-04,out,ap_payments,3944.49,ap,B-713,Driftwood Chemicals,due date
+downside,5,2027-01-04,2027-01-04,out,forecast_purchases,33973.55,pipeline,purchases 2026-12-07,,
+downside,5,2027-01-04,2027-01-05,out,ap_payments,1984.03,ap,B-730,Juniper Electrical,due date
+downside,5,2027-01-04,2027-01-05,out,insurance,9800.00,recurring,General liability insurance 2027-01-05,General liability insurance,
+downside,5,2027-01-04,2027-01-06,out,ap_payments,1208.57,ap,B-732,Juniper Electrical,due date
+downside,5,2027-01-04,2027-01-06,out,ap_payments,1485.19,ap,B-771,Upland Pallets,due date
+downside,5,2027-01-04,2027-01-07,in,ar_collections,1004.82,ar,INV-5311,Redfern Property Care,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-08,in,ar_collections,7755.84,ar,INV-5064,Fernhill Hardware,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-08,in,ar_collections,5628.78,ar,INV-5105,Hollow Oak Landscaping,"customer profile, p75 days late"
+downside,5,2027-01-04,2027-01-08,in,ar_collections,1523.52,ar,INV-5216,Northgate Hardware,"portfolio profile, p75 days late"
+downside,5,2027-01-04,2027-01-08,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-08,Fuel cards,
+downside,5,2027-01-04,2027-01-08,out,payroll,46000.00,payroll,Hourly crew 2027-01-08,Hourly crew,
+downside,5,2027-01-04,2027-01-08,out,payroll_tax,3519.00,payroll,Hourly crew 2027-01-08,Hourly crew,7.65% of gross
+downside,5,2027-01-04,2027-01-08,out,subscriptions,890.00,recurring,Inventory system 2027-01-10,Inventory system,
+downside,5,2027-01-04,2027-01-10,out,revolver_interest,114.11,revolver,interest week 5,Revolver,8.5% on 70000
+downside,6,2027-01-11,2027-01-11,in,ar_collections,6198.23,ar,INV-5042,Cobalt Landscaping,"customer profile, p75 days late"
+downside,6,2027-01-11,2027-01-11,in,ar_collections,2231.38,ar,INV-5176,Millrace Outfitters,"customer profile, p75 days late"
+downside,6,2027-01-11,2027-01-11,in,ar_collections,4918.98,ar,INV-5238,Oxbow Dental Studio,"customer profile, p75 days late"
+downside,6,2027-01-11,2027-01-11,in,ar_collections,6939.37,ar,INV-5370,Vervain Auto Works,"customer profile, p75 days late"
+downside,6,2027-01-11,2027-01-11,in,pipeline_collections,11430.68,pipeline,sales 2026-12-07,,lag 5 week(s)
+downside,6,2027-01-11,2027-01-11,in,pipeline_collections,22054.03,pipeline,sales 2026-12-14,,lag 4 week(s)
+downside,6,2027-01-11,2027-01-11,in,pipeline_collections,17258.66,pipeline,sales 2026-12-21,,lag 3 week(s)
+downside,6,2027-01-11,2027-01-11,in,pipeline_collections,8197.14,pipeline,sales 2026-12-28,,lag 2 week(s)
+downside,6,2027-01-11,2027-01-11,in,pipeline_collections,3758.21,pipeline,sales 2027-01-04,,lag 1 week(s)
+downside,6,2027-01-11,2027-01-11,out,forecast_purchases,32773.79,pipeline,purchases 2026-12-14,,
+downside,6,2027-01-11,2027-01-12,in,ar_collections,3597.30,ar,INV-5224,Oxbow Builders,"customer profile, p75 days late"
+downside,6,2027-01-11,2027-01-12,in,ar_collections,2525.42,ar,INV-5312,Redfern Property Care,"customer profile, p75 days late"
+downside,6,2027-01-11,2027-01-12,in,ar_collections,5328.36,ar,INV-5355,Upland Builders,"portfolio profile, p75 days late"
+downside,6,2027-01-11,2027-01-13,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-01-13,Scrap metal rebate,
+downside,6,2027-01-11,2027-01-13,out,ap_payments,2529.95,ap,B-769,Upland Pallets,due date
+downside,6,2027-01-11,2027-01-15,out,ap_payments,3408.13,ap,B-702,Birchline Packaging,due date
+downside,6,2027-01-11,2027-01-15,out,ap_payments,2785.02,ap,B-703,Birchline Packaging,due date
+downside,6,2027-01-11,2027-01-15,out,ap_payments,796.00,ap,B-724,Hollow Oak Fasteners,due date
+downside,6,2027-01-11,2027-01-15,out,ap_payments,4342.70,ap,B-733,Juniper Electrical,due date
+downside,6,2027-01-11,2027-01-15,out,ap_payments,663.75,ap,B-752,Quarry Office Supply,due date
+downside,6,2027-01-11,2027-01-15,out,debt_service,3200.00,recurring,Forklift loan 2027-01-15,Forklift loan,
+downside,6,2027-01-11,2027-01-15,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-15,Fuel cards,
+downside,6,2027-01-11,2027-01-15,out,payroll,31000.00,payroll,Salaried staff 2027-01-15,Salaried staff,
+downside,6,2027-01-11,2027-01-15,out,payroll_tax,2371.50,payroll,Salaried staff 2027-01-15,Salaried staff,7.65% of gross
+downside,6,2027-01-11,2027-01-15,out,taxes,26000.00,recurring,Estimated income tax 2027-01-15,Estimated income tax,
+downside,6,2027-01-11,2027-01-17,out,revolver_interest,130.41,revolver,interest week 6,Revolver,8.5% on 80000
+downside,7,2027-01-18,2027-01-19,in,ar_collections,9169.79,ar,INV-5094,Hollow Oak Bakery,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-19,in,ar_collections,1750.68,ar,INV-5190,Northgate Auto Works,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-19,in,ar_collections,6456.87,ar,INV-5302,Redfern Florist,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-19,in,ar_collections,2966.02,ar,INV-5320,Saltmarsh Brewing,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-19,in,ar_collections,11970.32,ar,INV-5357,Upland Builders,"portfolio profile, p75 days late"
+downside,7,2027-01-18,2027-01-19,in,ar_collections,1548.45,ar,INV-5361,Upland Fitness,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-19,in,ar_collections,7510.68,ar,INV-5418,Willowmere Print Shop,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-19,in,pipeline_collections,3810.23,pipeline,sales 2026-12-07,,lag 6 week(s)
+downside,7,2027-01-18,2027-01-19,in,pipeline_collections,11027.01,pipeline,sales 2026-12-14,,lag 5 week(s)
+downside,7,2027-01-18,2027-01-19,in,pipeline_collections,17258.66,pipeline,sales 2026-12-21,,lag 4 week(s)
+downside,7,2027-01-18,2027-01-19,in,pipeline_collections,16394.27,pipeline,sales 2026-12-28,,lag 3 week(s)
+downside,7,2027-01-18,2027-01-19,in,pipeline_collections,11274.62,pipeline,sales 2027-01-04,,lag 2 week(s)
+downside,7,2027-01-18,2027-01-19,in,pipeline_collections,3611.28,pipeline,sales 2027-01-11,,lag 1 week(s)
+downside,7,2027-01-18,2027-01-19,out,ap_payments,4243.64,ap,B-725,Hollow Oak Fasteners,due date
+downside,7,2027-01-18,2027-01-19,out,forecast_purchases,25647.54,pipeline,purchases 2026-12-21,,
+downside,7,2027-01-18,2027-01-20,out,debt_service,1150.00,recurring,Delivery van loan 2027-01-20,Delivery van loan,
+downside,7,2027-01-18,2027-01-21,in,ar_collections,3056.14,ar,INV-5225,Oxbow Builders,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-21,in,ar_collections,4622.00,ar,INV-5254,Oxbow Outfitters,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-21,out,ap_payments,2493.28,ap,B-705,Birchline Pallets,due date
+downside,7,2027-01-18,2027-01-22,in,ar_collections,6549.28,ar,INV-5043,Cobalt Landscaping,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-22,in,ar_collections,4794.23,ar,INV-5146,Larkspur Market,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-22,in,ar_collections,5510.44,ar,INV-5420,Willowmere Print Shop,"customer profile, p75 days late"
+downside,7,2027-01-18,2027-01-22,in,other_receipts,12400.00,oneoff,Insurance claim settlement,Insurance claim settlement,
+downside,7,2027-01-18,2027-01-22,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-22,Fuel cards,
+downside,7,2027-01-18,2027-01-22,out,payroll,46000.00,payroll,Hourly crew 2027-01-22,Hourly crew,
+downside,7,2027-01-18,2027-01-22,out,payroll_tax,3519.00,payroll,Hourly crew 2027-01-22,Hourly crew,7.65% of gross
+downside,7,2027-01-18,2027-01-24,out,revolver_interest,154.86,revolver,interest week 7,Revolver,8.5% on 95000
+downside,8,2027-01-25,2027-01-25,in,ar_collections,1549.99,ar,INV-5188,Northgate Auto Works,"customer profile, p75 days late"
+downside,8,2027-01-25,2027-01-25,in,pipeline_collections,3675.67,pipeline,sales 2026-12-14,,lag 6 week(s)
+downside,8,2027-01-25,2027-01-25,in,pipeline_collections,8629.33,pipeline,sales 2026-12-21,,lag 5 week(s)
+downside,8,2027-01-25,2027-01-25,in,pipeline_collections,16394.27,pipeline,sales 2026-12-28,,lag 4 week(s)
+downside,8,2027-01-25,2027-01-25,in,pipeline_collections,22549.24,pipeline,sales 2027-01-04,,lag 3 week(s)
+downside,8,2027-01-25,2027-01-25,in,pipeline_collections,10833.83,pipeline,sales 2027-01-11,,lag 2 week(s)
+downside,8,2027-01-25,2027-01-25,in,pipeline_collections,3328.08,pipeline,sales 2027-01-18,,lag 1 week(s)
+downside,8,2027-01-25,2027-01-25,out,forecast_purchases,24363.00,pipeline,purchases 2026-12-28,,
+downside,8,2027-01-25,2027-01-26,in,ar_collections,5971.54,ar,INV-5301,Redfern Florist,"customer profile, p75 days late"
+downside,8,2027-01-25,2027-01-27,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-01-27,Scrap metal rebate,
+downside,8,2027-01-25,2027-01-29,in,ar_collections,7934.22,ar,INV-5033,Cobalt Hardware,"customer profile, p75 days late"
+downside,8,2027-01-25,2027-01-29,in,ar_collections,5726.52,ar,INV-5396,Vervain Print Shop,"customer profile, p75 days late"
+downside,8,2027-01-25,2027-01-29,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-29,Fuel cards,
+downside,8,2027-01-25,2027-01-29,out,payroll,31000.00,payroll,Salaried staff 2027-01-31,Salaried staff,
+downside,8,2027-01-25,2027-01-29,out,payroll_tax,2371.50,payroll,Salaried staff 2027-01-31,Salaried staff,7.65% of gross
+downside,8,2027-01-25,2027-01-29,out,subscriptions,610.00,recurring,Phones and internet 2027-01-31,Phones and internet,
+downside,8,2027-01-25,2027-01-31,out,revolver_interest,103.75,revolver,interest week 8,Revolver,8.5% on 63644.15
+downside,9,2027-02-01,2027-02-01,in,pipeline_collections,2876.44,pipeline,sales 2026-12-21,,lag 6 week(s)
+downside,9,2027-02-01,2027-02-01,in,pipeline_collections,8197.13,pipeline,sales 2026-12-28,,lag 5 week(s)
+downside,9,2027-02-01,2027-02-01,in,pipeline_collections,22549.23,pipeline,sales 2027-01-04,,lag 4 week(s)
+downside,9,2027-02-01,2027-02-01,in,pipeline_collections,21667.67,pipeline,sales 2027-01-11,,lag 3 week(s)
+downside,9,2027-02-01,2027-02-01,in,pipeline_collections,9984.24,pipeline,sales 2027-01-18,,lag 2 week(s)
+downside,9,2027-02-01,2027-02-01,in,pipeline_collections,3563.48,pipeline,sales 2027-01-25,,lag 1 week(s)
+downside,9,2027-02-01,2027-02-01,out,forecast_purchases,33509.70,pipeline,purchases 2027-01-04,,
+downside,9,2027-02-01,2027-02-01,out,rent,14500.00,recurring,Warehouse lease 2027-02-01,Warehouse lease,
+downside,9,2027-02-01,2027-02-02,in,ar_collections,3001.91,ar,INV-5362,Upland Fitness,"customer profile, p75 days late"
+downside,9,2027-02-01,2027-02-03,out,subscriptions,420.00,recurring,Accounting software 2027-02-03,Accounting software,
+downside,9,2027-02-01,2027-02-05,in,ar_collections,4871.27,ar,INV-5303,Redfern Florist,"customer profile, p75 days late"
+downside,9,2027-02-01,2027-02-05,in,ar_collections,5361.88,ar,INV-5419,Willowmere Print Shop,"customer profile, p75 days late"
+downside,9,2027-02-01,2027-02-05,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-05,Fuel cards,
+downside,9,2027-02-01,2027-02-05,out,payroll,46000.00,payroll,Hourly crew 2027-02-05,Hourly crew,
+downside,9,2027-02-01,2027-02-05,out,payroll_tax,3519.00,payroll,Hourly crew 2027-02-05,Hourly crew,7.65% of gross
+downside,9,2027-02-01,2027-02-07,out,revolver_interest,60.56,revolver,interest week 9,Revolver,8.5% on 37149.71
+downside,10,2027-02-08,2027-02-08,in,pipeline_collections,2732.38,pipeline,sales 2026-12-28,,lag 6 week(s)
+downside,10,2027-02-08,2027-02-08,in,pipeline_collections,11274.62,pipeline,sales 2027-01-04,,lag 5 week(s)
+downside,10,2027-02-08,2027-02-08,in,pipeline_collections,21667.66,pipeline,sales 2027-01-11,,lag 4 week(s)
+downside,10,2027-02-08,2027-02-08,in,pipeline_collections,19968.49,pipeline,sales 2027-01-18,,lag 3 week(s)
+downside,10,2027-02-08,2027-02-08,in,pipeline_collections,10690.45,pipeline,sales 2027-01-25,,lag 2 week(s)
+downside,10,2027-02-08,2027-02-08,in,pipeline_collections,3634.79,pipeline,sales 2027-02-01,,lag 1 week(s)
+downside,10,2027-02-08,2027-02-08,out,forecast_purchases,32199.62,pipeline,purchases 2027-01-11,,
+downside,10,2027-02-08,2027-02-10,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-02-10,Scrap metal rebate,
+downside,10,2027-02-08,2027-02-10,out,capex,21500.00,oneoff,Racking upgrade,Racking upgrade,
+downside,10,2027-02-08,2027-02-10,out,subscriptions,890.00,recurring,Inventory system 2027-02-10,Inventory system,
+downside,10,2027-02-08,2027-02-12,out,debt_service,3200.00,recurring,Forklift loan 2027-02-15,Forklift loan,
+downside,10,2027-02-08,2027-02-12,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-12,Fuel cards,
+downside,10,2027-02-08,2027-02-12,out,payroll,31000.00,payroll,Salaried staff 2027-02-15,Salaried staff,
+downside,10,2027-02-08,2027-02-12,out,payroll_tax,2371.50,payroll,Salaried staff 2027-02-15,Salaried staff,7.65% of gross
+downside,10,2027-02-08,2027-02-14,out,revolver_interest,60.56,revolver,interest week 10,Revolver,8.5% on 37149.71
+downside,11,2027-02-15,2027-02-16,in,pipeline_collections,3758.20,pipeline,sales 2027-01-04,,lag 6 week(s)
+downside,11,2027-02-15,2027-02-16,in,pipeline_collections,10833.83,pipeline,sales 2027-01-11,,lag 5 week(s)
+downside,11,2027-02-15,2027-02-16,in,pipeline_collections,19968.49,pipeline,sales 2027-01-18,,lag 4 week(s)
+downside,11,2027-02-15,2027-02-16,in,pipeline_collections,21380.90,pipeline,sales 2027-01-25,,lag 3 week(s)
+downside,11,2027-02-15,2027-02-16,in,pipeline_collections,10904.35,pipeline,sales 2027-02-01,,lag 2 week(s)
+downside,11,2027-02-15,2027-02-16,in,pipeline_collections,3347.75,pipeline,sales 2027-02-08,,lag 1 week(s)
+downside,11,2027-02-15,2027-02-16,out,forecast_purchases,29674.53,pipeline,purchases 2027-01-18,,
+downside,11,2027-02-15,2027-02-19,out,debt_service,1150.00,recurring,Delivery van loan 2027-02-20,Delivery van loan,
+downside,11,2027-02-15,2027-02-19,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-19,Fuel cards,
+downside,11,2027-02-15,2027-02-19,out,payroll,46000.00,payroll,Hourly crew 2027-02-19,Hourly crew,
+downside,11,2027-02-15,2027-02-19,out,payroll_tax,3519.00,payroll,Hourly crew 2027-02-19,Hourly crew,7.65% of gross
+downside,11,2027-02-15,2027-02-21,out,revolver_interest,93.16,revolver,interest week 11,Revolver,8.5% on 57149.71
+downside,12,2027-02-22,2027-02-22,in,pipeline_collections,3611.28,pipeline,sales 2027-01-11,,lag 6 week(s)
+downside,12,2027-02-22,2027-02-22,in,pipeline_collections,9984.24,pipeline,sales 2027-01-18,,lag 5 week(s)
+downside,12,2027-02-22,2027-02-22,in,pipeline_collections,21380.90,pipeline,sales 2027-01-25,,lag 4 week(s)
+downside,12,2027-02-22,2027-02-22,in,pipeline_collections,21808.71,pipeline,sales 2027-02-01,,lag 3 week(s)
+downside,12,2027-02-22,2027-02-22,in,pipeline_collections,10043.24,pipeline,sales 2027-02-08,,lag 2 week(s)
+downside,12,2027-02-22,2027-02-22,in,pipeline_collections,3492.74,pipeline,sales 2027-02-15,,lag 1 week(s)
+downside,12,2027-02-22,2027-02-22,out,forecast_purchases,31773.47,pipeline,purchases 2027-01-25,,
+downside,12,2027-02-22,2027-02-24,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-02-24,Scrap metal rebate,
+downside,12,2027-02-22,2027-02-26,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-26,Fuel cards,
+downside,12,2027-02-22,2027-02-26,out,payroll,31000.00,payroll,Salaried staff 2027-02-28,Salaried staff,
+downside,12,2027-02-22,2027-02-26,out,payroll_tax,2371.50,payroll,Salaried staff 2027-02-28,Salaried staff,7.65% of gross
+downside,12,2027-02-22,2027-02-26,out,subscriptions,610.00,recurring,Phones and internet 2027-02-28,Phones and internet,
+downside,12,2027-02-22,2027-02-28,out,revolver_interest,109.46,revolver,interest week 12,Revolver,8.5% on 67149.71
+downside,13,2027-03-01,2027-03-01,in,pipeline_collections,3328.08,pipeline,sales 2027-01-18,,lag 6 week(s)
+downside,13,2027-03-01,2027-03-01,in,pipeline_collections,10690.45,pipeline,sales 2027-01-25,,lag 5 week(s)
+downside,13,2027-03-01,2027-03-01,in,pipeline_collections,21808.70,pipeline,sales 2027-02-01,,lag 4 week(s)
+downside,13,2027-03-01,2027-03-01,in,pipeline_collections,20086.48,pipeline,sales 2027-02-08,,lag 3 week(s)
+downside,13,2027-03-01,2027-03-01,in,pipeline_collections,10478.23,pipeline,sales 2027-02-15,,lag 2 week(s)
+downside,13,2027-03-01,2027-03-01,in,pipeline_collections,3703.01,pipeline,sales 2027-02-22,,lag 1 week(s)
+downside,13,2027-03-01,2027-03-01,out,forecast_purchases,32409.22,pipeline,purchases 2027-02-01,,
+downside,13,2027-03-01,2027-03-01,out,rent,14500.00,recurring,Warehouse lease 2027-03-01,Warehouse lease,
+downside,13,2027-03-01,2027-03-03,out,subscriptions,420.00,recurring,Accounting software 2027-03-03,Accounting software,
+downside,13,2027-03-01,2027-03-05,out,other_disbursements,2300.00,recurring,Fuel cards 2027-03-05,Fuel cards,
+downside,13,2027-03-01,2027-03-05,out,payroll,46000.00,payroll,Hourly crew 2027-03-05,Hourly crew,
+downside,13,2027-03-01,2027-03-05,out,payroll_tax,3519.00,payroll,Hourly crew 2027-03-05,Hourly crew,7.65% of gross
+downside,13,2027-03-01,2027-03-07,out,revolver_interest,109.46,revolver,interest week 13,Revolver,8.5% on 67149.71
+upside,1,2026-12-07,2026-12-07,in,ar_collections,1741.72,ar,INV-5006,Birchline Builders,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,2953.78,ar,INV-5012,Birchline Hardware,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,3276.18,ar,INV-5023,Cobalt Dental Studio,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,2244.68,ar,INV-5024,Cobalt Dental Studio,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,1498.16,ar,INV-5050,Fernhill Builders,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,7205.98,ar,INV-5065,Fernhill Hardware,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,4326.49,ar,INV-5066,Granite Builders,"portfolio profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,11319.32,ar,INV-5068,Granite Builders,"portfolio profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,7861.20,ar,INV-5130,Juniper Auto Works,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,7650.92,ar,INV-5131,Juniper Auto Works,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,4358.92,ar,INV-5160,Larkspur Veterinary,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,15852.53,ar,INV-5161,Larkspur Veterinary,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,10200.41,ar,INV-5162,Larkspur Veterinary,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,1282.30,ar,INV-5217,Northgate Hardware,"portfolio profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,2137.70,ar,INV-5260,Oxbow Print Shop,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,5422.71,ar,INV-5261,Oxbow Print Shop,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,3908.01,ar,INV-5262,Oxbow Print Shop,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,2777.66,ar,INV-5278,Pinecrest Print Shop,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,7623.40,ar,INV-5293,Quarry Outfitters,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,in,ar_collections,6358.80,ar,INV-5356,Upland Builders,"portfolio profile, p25 days late"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,3277.94,ap,B-712,Driftwood Chemicals,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,4395.32,ap,B-714,Driftwood Safety Gear,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,1097.62,ap,B-715,Driftwood Safety Gear,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,3491.23,ap,B-720,Elmstead Fasteners,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,1823.76,ap,B-722,Fernhill Office Supply,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,932.42,ap,B-723,Fernhill Office Supply,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,1283.32,ap,B-741,Larkspur Office Supply,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,974.32,ap,B-742,Millrace Packaging,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,4027.99,ap,B-751,Oxbow Pallets,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,3548.04,ap,B-759,Redfern Fuel Service,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,2448.60,ap,B-763,Saltmarsh Labels,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,3459.98,ap,B-764,Saltmarsh Labels,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,3403.42,ap,B-766,Thistle Paper Goods,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,3816.37,ap,B-767,Thistle Paper Goods,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,2729.31,ap,B-773,Willowmere Labels,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,3451.70,ap,B-775,Willowmere Labels,"past due, paid now"
+upside,1,2026-12-07,2026-12-07,out,ap_payments,1312.87,ap,B-776,Willowmere Labels,"past due, paid now"
+upside,1,2026-12-07,2026-12-08,out,ap_payments,2308.19,ap,B-760,Redfern Plumbing Parts,due date
+upside,1,2026-12-07,2026-12-09,in,ar_collections,3024.94,ar,INV-5201,Northgate Builders,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-09,in,ar_collections,1720.78,ar,INV-5353,Thistle Cafe,"customer profile, p25 days late"
+upside,1,2026-12-07,2026-12-09,out,ap_payments,4323.82,ap,B-718,Elmstead Fasteners,due date
+upside,1,2026-12-07,2026-12-09,out,ap_payments,2161.99,ap,B-757,Quarry Paper Goods,due date
+upside,1,2026-12-07,2026-12-09,out,ap_payments,799.30,ap,B-765,Saltmarsh Labels,due date
+upside,1,2026-12-07,2026-12-10,out,subscriptions,890.00,recurring,Inventory system 2026-12-10,Inventory system,
+upside,1,2026-12-07,2026-12-11,out,ap_payments,3924.29,ap,B-704,Birchline Pallets,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,1767.06,ap,B-706,Cobalt Fuel Service,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,626.73,ap,B-717,Driftwood Safety Gear,"early pay, discount taken"
+upside,1,2026-12-07,2026-12-11,out,ap_payments,3660.73,ap,B-719,Elmstead Fasteners,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,692.13,ap,B-721,Fernhill Office Supply,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,4992.14,ap,B-738,Larkspur Office Supply,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,1428.86,ap,B-743,Millrace Safety Gear,"early pay, discount taken"
+upside,1,2026-12-07,2026-12-11,out,ap_payments,2826.82,ap,B-744,Millrace Steel Stock,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,1788.69,ap,B-746,Millrace Steel Stock,"early pay, discount taken"
+upside,1,2026-12-07,2026-12-11,out,ap_payments,4621.42,ap,B-747,Millrace Steel Stock,"early pay, discount taken"
+upside,1,2026-12-07,2026-12-11,out,ap_payments,4040.60,ap,B-750,Oxbow Pallets,"early pay, discount taken"
+upside,1,2026-12-07,2026-12-11,out,ap_payments,4522.03,ap,B-762,Saltmarsh Labels,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,3307.83,ap,B-770,Upland Pallets,due date
+upside,1,2026-12-07,2026-12-11,out,ap_payments,1865.44,ap,B-774,Willowmere Labels,due date
+upside,1,2026-12-07,2026-12-11,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-11,Fuel cards,
+upside,1,2026-12-07,2026-12-11,out,payroll,46000.00,payroll,Hourly crew 2026-12-11,Hourly crew,
+upside,1,2026-12-07,2026-12-11,out,payroll_tax,3519.00,payroll,Hourly crew 2026-12-11,Hourly crew,7.65% of gross
+upside,1,2026-12-07,2026-12-13,out,revolver_interest,65.21,revolver,interest week 1,Revolver,8.5% on 40000
+upside,2,2026-12-14,2026-12-14,in,ar_collections,808.22,ar,INV-5177,Millrace Outfitters,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-14,in,ar_collections,2751.08,ar,INV-5202,Northgate Builders,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-14,in,ar_collections,7555.90,ar,INV-5369,Vervain Auto Works,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-14,in,ar_collections,4744.05,ar,INV-5380,Vervain Florist,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-14,in,ar_collections,2915.03,ar,INV-5395,Vervain Print Shop,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-14,in,pipeline_collections,5190.41,pipeline,sales 2026-12-07,,lag 1 week(s)
+upside,2,2026-12-14,2026-12-14,out,ap_payments,3151.30,ap,B-753,Quarry Office Supply,due date
+upside,2,2026-12-14,2026-12-14,out,ap_payments,5099.48,ap,B-758,Redfern Fuel Service,due date
+upside,2,2026-12-14,2026-12-15,in,ar_collections,8075.00,ar,INV-5067,Granite Builders,"portfolio profile, p25 days late"
+upside,2,2026-12-14,2026-12-15,in,ar_collections,6025.38,ar,INV-5082,Granite Cafe,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-15,out,ap_payments,622.56,ap,B-745,Millrace Steel Stock,due date
+upside,2,2026-12-14,2026-12-15,out,ap_payments,3009.56,ap,B-749,Oxbow Pallets,due date
+upside,2,2026-12-14,2026-12-15,out,debt_service,3200.00,recurring,Forklift loan 2026-12-15,Forklift loan,
+upside,2,2026-12-14,2026-12-15,out,payroll,31000.00,payroll,Salaried staff 2026-12-15,Salaried staff,
+upside,2,2026-12-14,2026-12-15,out,payroll_tax,2371.50,payroll,Salaried staff 2026-12-15,Salaried staff,7.65% of gross
+upside,2,2026-12-14,2026-12-16,in,ar_collections,6968.00,ar,INV-5292,Quarry Outfitters,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-16,in,other_receipts,650.00,recurring,Scrap metal rebate 2026-12-16,Scrap metal rebate,
+upside,2,2026-12-14,2026-12-16,out,ap_payments,1740.76,ap,B-735,Kettle Plumbing Parts,due date
+upside,2,2026-12-14,2026-12-16,out,ap_payments,3406.85,ap,B-756,Quarry Paper Goods,"early pay, discount taken"
+upside,2,2026-12-14,2026-12-17,in,ar_collections,9389.17,ar,INV-5132,Juniper Auto Works,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-17,in,ar_collections,4972.21,ar,INV-5331,Saltmarsh Market,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-18,in,ar_collections,1315.49,ar,INV-5189,Northgate Auto Works,"customer profile, p25 days late"
+upside,2,2026-12-14,2026-12-18,out,ap_payments,2566.61,ap,B-708,Cobalt Fuel Service,due date
+upside,2,2026-12-14,2026-12-18,out,ap_payments,2765.40,ap,B-728,Hollow Oak Labels,due date
+upside,2,2026-12-14,2026-12-18,out,ap_payments,3908.99,ap,B-729,Hollow Oak Labels,"early pay, discount taken"
+upside,2,2026-12-14,2026-12-18,out,ap_payments,4403.16,ap,B-734,Juniper Safety Gear,due date
+upside,2,2026-12-14,2026-12-18,out,debt_service,1150.00,recurring,Delivery van loan 2026-12-20,Delivery van loan,
+upside,2,2026-12-14,2026-12-18,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-18,Fuel cards,
+upside,3,2026-12-21,2026-12-21,in,ar_collections,2209.37,ar,INV-5049,Fernhill Builders,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-21,in,ar_collections,10272.39,ar,INV-5106,Hollow Oak Landscaping,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-21,in,ar_collections,6442.28,ar,INV-5120,Ironleaf Hardware,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-21,in,ar_collections,3364.68,ar,INV-5140,Larkspur Dental Studio,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-21,in,ar_collections,3671.52,ar,INV-5200,Northgate Builders,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-21,in,ar_collections,1603.71,ar,INV-5216,Northgate Hardware,"portfolio profile, p25 days late"
+upside,3,2026-12-21,2026-12-21,in,ar_collections,2104.61,ar,INV-5341,Saltmarsh Outfitters,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-21,in,pipeline_collections,15571.21,pipeline,sales 2026-12-07,,lag 2 week(s)
+upside,3,2026-12-21,2026-12-21,in,pipeline_collections,5007.11,pipeline,sales 2026-12-14,,lag 1 week(s)
+upside,3,2026-12-21,2026-12-21,out,ap_payments,2208.05,ap,B-772,Upland Pallets,due date
+upside,3,2026-12-21,2026-12-22,in,ar_collections,13024.04,ar,INV-5081,Granite Cafe,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-22,in,ar_collections,3885.55,ar,INV-5332,Saltmarsh Market,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-22,in,ar_collections,6391.40,ar,INV-5379,Vervain Florist,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-22,out,ap_payments,4530.57,ap,B-739,Larkspur Office Supply,due date
+upside,3,2026-12-21,2026-12-22,out,ap_payments,2718.61,ap,B-740,Larkspur Office Supply,due date
+upside,3,2026-12-21,2026-12-22,out,ap_payments,2503.65,ap,B-761,Redfern Plumbing Parts,due date
+upside,3,2026-12-21,2026-12-23,in,ar_collections,5608.80,ar,INV-5355,Upland Builders,"portfolio profile, p25 days late"
+upside,3,2026-12-21,2026-12-23,out,ap_payments,973.53,ap,B-710,Cobalt Labels,due date
+upside,3,2026-12-21,2026-12-24,in,ar_collections,8233.47,ar,INV-5080,Granite Cafe,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-24,in,ar_collections,1399.63,ar,INV-5277,Pinecrest Print Shop,"customer profile, p25 days late"
+upside,3,2026-12-21,2026-12-24,out,ap_payments,1947.83,ap,B-716,Driftwood Safety Gear,due date
+upside,3,2026-12-21,2026-12-24,out,ap_payments,2004.40,ap,B-727,Hollow Oak Fasteners,due date
+upside,3,2026-12-21,2026-12-24,out,ap_payments,2382.35,ap,B-736,Kettle Plumbing Parts,due date
+upside,3,2026-12-21,2026-12-24,out,ap_payments,4487.75,ap,B-748,Northgate Freight,due date
+upside,3,2026-12-21,2026-12-24,out,ap_payments,1678.43,ap,B-768,Thistle Paper Goods,due date
+upside,3,2026-12-21,2026-12-24,out,ap_payments,756.31,ap,B-777,Yarrow Pallets,due date
+upside,3,2026-12-21,2026-12-24,out,other_disbursements,2300.00,recurring,Fuel cards 2026-12-25,Fuel cards,
+upside,3,2026-12-21,2026-12-24,out,payroll,46000.00,payroll,Hourly crew 2026-12-25,Hourly crew,
+upside,3,2026-12-21,2026-12-24,out,payroll_tax,3519.00,payroll,Hourly crew 2026-12-25,Hourly crew,7.65% of gross
+upside,4,2026-12-28,2026-12-28,in,ar_collections,8385.02,ar,INV-5032,Cobalt Hardware,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,7461.49,ar,INV-5034,Cobalt Hardware,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,1491.36,ar,INV-5178,Millrace Outfitters,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,2500.77,ar,INV-5215,Northgate Cafe,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,3298.75,ar,INV-5253,Oxbow Outfitters,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,4621.57,ar,INV-5319,Saltmarsh Brewing,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,2220.83,ar,INV-5354,Thistle Cafe,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,12600.34,ar,INV-5357,Upland Builders,"portfolio profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,ar_collections,14964.75,ar,INV-5410,Willowmere Hardware,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-28,in,pipeline_collections,31142.42,pipeline,sales 2026-12-07,,lag 3 week(s)
+upside,4,2026-12-28,2026-12-28,in,pipeline_collections,15021.32,pipeline,sales 2026-12-14,,lag 2 week(s)
+upside,4,2026-12-28,2026-12-28,in,pipeline_collections,3918.38,pipeline,sales 2026-12-21,,lag 1 week(s)
+upside,4,2026-12-28,2026-12-28,out,ap_payments,1453.78,ap,B-709,Cobalt Fuel Service,due date
+upside,4,2026-12-28,2026-12-28,out,ap_payments,2606.64,ap,B-711,Driftwood Chemicals,due date
+upside,4,2026-12-28,2026-12-28,out,capex,68000.00,oneoff,Replacement box truck,Replacement box truck,
+upside,4,2026-12-28,2026-12-29,in,ar_collections,2298.79,ar,INV-5226,Oxbow Builders,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-30,in,ar_collections,5925.03,ar,INV-5105,Hollow Oak Landscaping,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-30,in,other_receipts,650.00,recurring,Scrap metal rebate 2026-12-30,Scrap metal rebate,
+upside,4,2026-12-28,2026-12-30,out,ap_payments,2748.10,ap,B-701,Birchline Packaging,due date
+upside,4,2026-12-28,2026-12-31,in,ar_collections,1057.71,ar,INV-5311,Redfern Property Care,"customer profile, p25 days late"
+upside,4,2026-12-28,2026-12-31,out,ap_payments,4922.27,ap,B-707,Cobalt Fuel Service,due date
+upside,4,2026-12-28,2026-12-31,out,ap_payments,2463.23,ap,B-726,Hollow Oak Fasteners,due date
+upside,4,2026-12-28,2026-12-31,out,ap_payments,4458.25,ap,B-731,Juniper Electrical,due date
+upside,4,2026-12-28,2026-12-31,out,ap_payments,4158.80,ap,B-737,Kettle Tooling,due date
+upside,4,2026-12-28,2026-12-31,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-01,Fuel cards,
+upside,4,2026-12-28,2026-12-31,out,payroll,31000.00,payroll,Salaried staff 2026-12-31,Salaried staff,
+upside,4,2026-12-28,2026-12-31,out,payroll,18000.00,oneoff,Year-end bonuses,Year-end bonuses,
+upside,4,2026-12-28,2026-12-31,out,payroll_tax,2371.50,payroll,Salaried staff 2026-12-31,Salaried staff,7.65% of gross
+upside,4,2026-12-28,2026-12-31,out,rent,14500.00,recurring,Warehouse lease 2027-01-01,Warehouse lease,
+upside,4,2026-12-28,2026-12-31,out,subscriptions,420.00,recurring,Accounting software 2027-01-03,Accounting software,
+upside,4,2026-12-28,2026-12-31,out,subscriptions,610.00,recurring,Phones and internet 2026-12-31,Phones and internet,
+upside,5,2027-01-04,2027-01-04,in,ar_collections,6524.45,ar,INV-5042,Cobalt Landscaping,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-04,in,ar_collections,8164.04,ar,INV-5064,Fernhill Hardware,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-04,in,ar_collections,2348.82,ar,INV-5176,Millrace Outfitters,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-04,in,ar_collections,5177.87,ar,INV-5238,Oxbow Dental Studio,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-04,in,ar_collections,7304.60,ar,INV-5370,Vervain Auto Works,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-04,in,ar_collections,5265.16,ar,INV-5409,Willowmere Hardware,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-04,in,pipeline_collections,31142.42,pipeline,sales 2026-12-07,,lag 4 week(s)
+upside,5,2027-01-04,2027-01-04,in,pipeline_collections,30042.64,pipeline,sales 2026-12-14,,lag 3 week(s)
+upside,5,2027-01-04,2027-01-04,in,pipeline_collections,11755.13,pipeline,sales 2026-12-21,,lag 2 week(s)
+upside,5,2027-01-04,2027-01-04,in,pipeline_collections,3722.13,pipeline,sales 2026-12-28,,lag 1 week(s)
+upside,5,2027-01-04,2027-01-04,out,ap_payments,3944.49,ap,B-713,Driftwood Chemicals,due date
+upside,5,2027-01-04,2027-01-04,out,forecast_purchases,33973.55,pipeline,purchases 2026-12-07,,
+upside,5,2027-01-04,2027-01-05,in,ar_collections,2658.34,ar,INV-5312,Redfern Property Care,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-05,out,ap_payments,1984.03,ap,B-730,Juniper Electrical,due date
+upside,5,2027-01-04,2027-01-05,out,insurance,9800.00,recurring,General liability insurance 2027-01-05,General liability insurance,
+upside,5,2027-01-04,2027-01-06,out,ap_payments,1208.57,ap,B-732,Juniper Electrical,due date
+upside,5,2027-01-04,2027-01-06,out,ap_payments,1485.19,ap,B-771,Upland Pallets,due date
+upside,5,2027-01-04,2027-01-08,in,ar_collections,1842.82,ar,INV-5190,Northgate Auto Works,"customer profile, p25 days late"
+upside,5,2027-01-04,2027-01-08,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-08,Fuel cards,
+upside,5,2027-01-04,2027-01-08,out,payroll,46000.00,payroll,Hourly crew 2027-01-08,Hourly crew,
+upside,5,2027-01-04,2027-01-08,out,payroll_tax,3519.00,payroll,Hourly crew 2027-01-08,Hourly crew,7.65% of gross
+upside,5,2027-01-04,2027-01-08,out,subscriptions,890.00,recurring,Inventory system 2027-01-10,Inventory system,
+upside,6,2027-01-11,2027-01-11,in,ar_collections,3786.63,ar,INV-5224,Oxbow Builders,"customer profile, p25 days late"
+upside,6,2027-01-11,2027-01-11,in,ar_collections,7905.98,ar,INV-5418,Willowmere Print Shop,"customer profile, p25 days late"
+upside,6,2027-01-11,2027-01-11,in,pipeline_collections,15571.21,pipeline,sales 2026-12-07,,lag 5 week(s)
+upside,6,2027-01-11,2027-01-11,in,pipeline_collections,30042.64,pipeline,sales 2026-12-14,,lag 4 week(s)
+upside,6,2027-01-11,2027-01-11,in,pipeline_collections,23510.25,pipeline,sales 2026-12-21,,lag 3 week(s)
+upside,6,2027-01-11,2027-01-11,in,pipeline_collections,11166.38,pipeline,sales 2026-12-28,,lag 2 week(s)
+upside,6,2027-01-11,2027-01-11,in,pipeline_collections,5119.54,pipeline,sales 2027-01-04,,lag 1 week(s)
+upside,6,2027-01-11,2027-01-11,out,forecast_purchases,32773.79,pipeline,purchases 2026-12-14,,
+upside,6,2027-01-11,2027-01-13,in,ar_collections,1631.57,ar,INV-5188,Northgate Auto Works,"customer profile, p25 days late"
+upside,6,2027-01-11,2027-01-13,in,ar_collections,3122.13,ar,INV-5320,Saltmarsh Brewing,"customer profile, p25 days late"
+upside,6,2027-01-11,2027-01-13,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-01-13,Scrap metal rebate,
+upside,6,2027-01-11,2027-01-13,out,ap_payments,2529.95,ap,B-769,Upland Pallets,due date
+upside,6,2027-01-11,2027-01-14,in,ar_collections,6796.71,ar,INV-5302,Redfern Florist,"customer profile, p25 days late"
+upside,6,2027-01-11,2027-01-15,in,ar_collections,6893.98,ar,INV-5043,Cobalt Landscaping,"customer profile, p25 days late"
+upside,6,2027-01-11,2027-01-15,in,ar_collections,9652.41,ar,INV-5094,Hollow Oak Bakery,"customer profile, p25 days late"
+upside,6,2027-01-11,2027-01-15,out,ap_payments,3408.13,ap,B-702,Birchline Packaging,due date
+upside,6,2027-01-11,2027-01-15,out,ap_payments,2785.02,ap,B-703,Birchline Packaging,due date
+upside,6,2027-01-11,2027-01-15,out,ap_payments,796.00,ap,B-724,Hollow Oak Fasteners,due date
+upside,6,2027-01-11,2027-01-15,out,ap_payments,4342.70,ap,B-733,Juniper Electrical,due date
+upside,6,2027-01-11,2027-01-15,out,ap_payments,663.75,ap,B-752,Quarry Office Supply,due date
+upside,6,2027-01-11,2027-01-15,out,debt_service,3200.00,recurring,Forklift loan 2027-01-15,Forklift loan,
+upside,6,2027-01-11,2027-01-15,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-15,Fuel cards,
+upside,6,2027-01-11,2027-01-15,out,payroll,31000.00,payroll,Salaried staff 2027-01-15,Salaried staff,
+upside,6,2027-01-11,2027-01-15,out,payroll_tax,2371.50,payroll,Salaried staff 2027-01-15,Salaried staff,7.65% of gross
+upside,6,2027-01-11,2027-01-15,out,taxes,26000.00,recurring,Estimated income tax 2027-01-15,Estimated income tax,
+upside,7,2027-01-18,2027-01-19,in,ar_collections,3216.99,ar,INV-5225,Oxbow Builders,"customer profile, p25 days late"
+upside,7,2027-01-18,2027-01-19,in,ar_collections,1629.95,ar,INV-5361,Upland Fitness,"customer profile, p25 days late"
+upside,7,2027-01-18,2027-01-19,in,ar_collections,5800.46,ar,INV-5420,Willowmere Print Shop,"customer profile, p25 days late"
+upside,7,2027-01-18,2027-01-19,in,pipeline_collections,5190.40,pipeline,sales 2026-12-07,,lag 6 week(s)
+upside,7,2027-01-18,2027-01-19,in,pipeline_collections,15021.32,pipeline,sales 2026-12-14,,lag 5 week(s)
+upside,7,2027-01-18,2027-01-19,in,pipeline_collections,23510.25,pipeline,sales 2026-12-21,,lag 4 week(s)
+upside,7,2027-01-18,2027-01-19,in,pipeline_collections,22332.75,pipeline,sales 2026-12-28,,lag 3 week(s)
+upside,7,2027-01-18,2027-01-19,in,pipeline_collections,15358.61,pipeline,sales 2027-01-04,,lag 2 week(s)
+upside,7,2027-01-18,2027-01-19,in,pipeline_collections,4919.39,pipeline,sales 2027-01-11,,lag 1 week(s)
+upside,7,2027-01-18,2027-01-19,out,ap_payments,4243.64,ap,B-725,Hollow Oak Fasteners,due date
+upside,7,2027-01-18,2027-01-19,out,forecast_purchases,25647.54,pipeline,purchases 2026-12-21,,
+upside,7,2027-01-18,2027-01-20,in,ar_collections,4865.26,ar,INV-5254,Oxbow Outfitters,"customer profile, p25 days late"
+upside,7,2027-01-18,2027-01-20,out,debt_service,1150.00,recurring,Delivery van loan 2027-01-20,Delivery van loan,
+upside,7,2027-01-18,2027-01-21,in,ar_collections,5046.56,ar,INV-5146,Larkspur Market,"customer profile, p25 days late"
+upside,7,2027-01-18,2027-01-21,out,ap_payments,2493.28,ap,B-705,Birchline Pallets,due date
+upside,7,2027-01-18,2027-01-22,in,ar_collections,6027.92,ar,INV-5396,Vervain Print Shop,"customer profile, p25 days late"
+upside,7,2027-01-18,2027-01-22,in,other_receipts,12400.00,oneoff,Insurance claim settlement,Insurance claim settlement,
+upside,7,2027-01-18,2027-01-22,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-22,Fuel cards,
+upside,7,2027-01-18,2027-01-22,out,payroll,46000.00,payroll,Hourly crew 2027-01-22,Hourly crew,
+upside,7,2027-01-18,2027-01-22,out,payroll_tax,3519.00,payroll,Hourly crew 2027-01-22,Hourly crew,7.65% of gross
+upside,8,2027-01-25,2027-01-25,in,ar_collections,6285.83,ar,INV-5301,Redfern Florist,"customer profile, p25 days late"
+upside,8,2027-01-25,2027-01-25,in,pipeline_collections,5007.11,pipeline,sales 2026-12-14,,lag 6 week(s)
+upside,8,2027-01-25,2027-01-25,in,pipeline_collections,11755.12,pipeline,sales 2026-12-21,,lag 5 week(s)
+upside,8,2027-01-25,2027-01-25,in,pipeline_collections,22332.75,pipeline,sales 2026-12-28,,lag 4 week(s)
+upside,8,2027-01-25,2027-01-25,in,pipeline_collections,30717.23,pipeline,sales 2027-01-04,,lag 3 week(s)
+upside,8,2027-01-25,2027-01-25,in,pipeline_collections,14758.16,pipeline,sales 2027-01-11,,lag 2 week(s)
+upside,8,2027-01-25,2027-01-25,in,pipeline_collections,4533.61,pipeline,sales 2027-01-18,,lag 1 week(s)
+upside,8,2027-01-25,2027-01-25,out,forecast_purchases,24363.00,pipeline,purchases 2026-12-28,,
+upside,8,2027-01-25,2027-01-26,in,ar_collections,8351.81,ar,INV-5033,Cobalt Hardware,"customer profile, p25 days late"
+upside,8,2027-01-25,2027-01-27,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-01-27,Scrap metal rebate,
+upside,8,2027-01-25,2027-01-29,out,other_disbursements,2300.00,recurring,Fuel cards 2027-01-29,Fuel cards,
+upside,8,2027-01-25,2027-01-29,out,payroll,31000.00,payroll,Salaried staff 2027-01-31,Salaried staff,
+upside,8,2027-01-25,2027-01-29,out,payroll_tax,2371.50,payroll,Salaried staff 2027-01-31,Salaried staff,7.65% of gross
+upside,8,2027-01-25,2027-01-29,out,subscriptions,610.00,recurring,Phones and internet 2027-01-31,Phones and internet,
+upside,9,2027-02-01,2027-02-01,in,ar_collections,3159.91,ar,INV-5362,Upland Fitness,"customer profile, p25 days late"
+upside,9,2027-02-01,2027-02-01,in,ar_collections,5644.08,ar,INV-5419,Willowmere Print Shop,"customer profile, p25 days late"
+upside,9,2027-02-01,2027-02-01,in,pipeline_collections,3918.37,pipeline,sales 2026-12-21,,lag 6 week(s)
+upside,9,2027-02-01,2027-02-01,in,pipeline_collections,11166.38,pipeline,sales 2026-12-28,,lag 5 week(s)
+upside,9,2027-02-01,2027-02-01,in,pipeline_collections,30717.22,pipeline,sales 2027-01-04,,lag 4 week(s)
+upside,9,2027-02-01,2027-02-01,in,pipeline_collections,29516.32,pipeline,sales 2027-01-11,,lag 3 week(s)
+upside,9,2027-02-01,2027-02-01,in,pipeline_collections,13600.83,pipeline,sales 2027-01-18,,lag 2 week(s)
+upside,9,2027-02-01,2027-02-01,in,pipeline_collections,4854.28,pipeline,sales 2027-01-25,,lag 1 week(s)
+upside,9,2027-02-01,2027-02-01,out,forecast_purchases,33509.70,pipeline,purchases 2027-01-04,,
+upside,9,2027-02-01,2027-02-01,out,rent,14500.00,recurring,Warehouse lease 2027-02-01,Warehouse lease,
+upside,9,2027-02-01,2027-02-03,in,ar_collections,5127.65,ar,INV-5303,Redfern Florist,"customer profile, p25 days late"
+upside,9,2027-02-01,2027-02-03,out,subscriptions,420.00,recurring,Accounting software 2027-02-03,Accounting software,
+upside,9,2027-02-01,2027-02-05,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-05,Fuel cards,
+upside,9,2027-02-01,2027-02-05,out,payroll,46000.00,payroll,Hourly crew 2027-02-05,Hourly crew,
+upside,9,2027-02-01,2027-02-05,out,payroll_tax,3519.00,payroll,Hourly crew 2027-02-05,Hourly crew,7.65% of gross
+upside,10,2027-02-08,2027-02-08,in,pipeline_collections,3722.12,pipeline,sales 2026-12-28,,lag 6 week(s)
+upside,10,2027-02-08,2027-02-08,in,pipeline_collections,15358.61,pipeline,sales 2027-01-04,,lag 5 week(s)
+upside,10,2027-02-08,2027-02-08,in,pipeline_collections,29516.32,pipeline,sales 2027-01-11,,lag 4 week(s)
+upside,10,2027-02-08,2027-02-08,in,pipeline_collections,27201.65,pipeline,sales 2027-01-18,,lag 3 week(s)
+upside,10,2027-02-08,2027-02-08,in,pipeline_collections,14562.84,pipeline,sales 2027-01-25,,lag 2 week(s)
+upside,10,2027-02-08,2027-02-08,in,pipeline_collections,4951.41,pipeline,sales 2027-02-01,,lag 1 week(s)
+upside,10,2027-02-08,2027-02-08,out,forecast_purchases,32199.62,pipeline,purchases 2027-01-11,,
+upside,10,2027-02-08,2027-02-10,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-02-10,Scrap metal rebate,
+upside,10,2027-02-08,2027-02-10,out,capex,21500.00,oneoff,Racking upgrade,Racking upgrade,
+upside,10,2027-02-08,2027-02-10,out,subscriptions,890.00,recurring,Inventory system 2027-02-10,Inventory system,
+upside,10,2027-02-08,2027-02-12,out,debt_service,3200.00,recurring,Forklift loan 2027-02-15,Forklift loan,
+upside,10,2027-02-08,2027-02-12,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-12,Fuel cards,
+upside,10,2027-02-08,2027-02-12,out,payroll,31000.00,payroll,Salaried staff 2027-02-15,Salaried staff,
+upside,10,2027-02-08,2027-02-12,out,payroll_tax,2371.50,payroll,Salaried staff 2027-02-15,Salaried staff,7.65% of gross
+upside,11,2027-02-15,2027-02-16,in,pipeline_collections,5119.54,pipeline,sales 2027-01-04,,lag 6 week(s)
+upside,11,2027-02-15,2027-02-16,in,pipeline_collections,14758.16,pipeline,sales 2027-01-11,,lag 5 week(s)
+upside,11,2027-02-15,2027-02-16,in,pipeline_collections,27201.65,pipeline,sales 2027-01-18,,lag 4 week(s)
+upside,11,2027-02-15,2027-02-16,in,pipeline_collections,29125.68,pipeline,sales 2027-01-25,,lag 3 week(s)
+upside,11,2027-02-15,2027-02-16,in,pipeline_collections,14854.23,pipeline,sales 2027-02-01,,lag 2 week(s)
+upside,11,2027-02-15,2027-02-16,in,pipeline_collections,4560.40,pipeline,sales 2027-02-08,,lag 1 week(s)
+upside,11,2027-02-15,2027-02-16,out,forecast_purchases,29674.53,pipeline,purchases 2027-01-18,,
+upside,11,2027-02-15,2027-02-19,out,debt_service,1150.00,recurring,Delivery van loan 2027-02-20,Delivery van loan,
+upside,11,2027-02-15,2027-02-19,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-19,Fuel cards,
+upside,11,2027-02-15,2027-02-19,out,payroll,46000.00,payroll,Hourly crew 2027-02-19,Hourly crew,
+upside,11,2027-02-15,2027-02-19,out,payroll_tax,3519.00,payroll,Hourly crew 2027-02-19,Hourly crew,7.65% of gross
+upside,12,2027-02-22,2027-02-22,in,pipeline_collections,4919.39,pipeline,sales 2027-01-11,,lag 6 week(s)
+upside,12,2027-02-22,2027-02-22,in,pipeline_collections,13600.83,pipeline,sales 2027-01-18,,lag 5 week(s)
+upside,12,2027-02-22,2027-02-22,in,pipeline_collections,29125.67,pipeline,sales 2027-01-25,,lag 4 week(s)
+upside,12,2027-02-22,2027-02-22,in,pipeline_collections,29708.45,pipeline,sales 2027-02-01,,lag 3 week(s)
+upside,12,2027-02-22,2027-02-22,in,pipeline_collections,13681.19,pipeline,sales 2027-02-08,,lag 2 week(s)
+upside,12,2027-02-22,2027-02-22,in,pipeline_collections,4757.92,pipeline,sales 2027-02-15,,lag 1 week(s)
+upside,12,2027-02-22,2027-02-22,out,forecast_purchases,31773.47,pipeline,purchases 2027-01-25,,
+upside,12,2027-02-22,2027-02-24,in,other_receipts,650.00,recurring,Scrap metal rebate 2027-02-24,Scrap metal rebate,
+upside,12,2027-02-22,2027-02-26,out,other_disbursements,2300.00,recurring,Fuel cards 2027-02-26,Fuel cards,
+upside,12,2027-02-22,2027-02-26,out,payroll,31000.00,payroll,Salaried staff 2027-02-28,Salaried staff,
+upside,12,2027-02-22,2027-02-26,out,payroll_tax,2371.50,payroll,Salaried staff 2027-02-28,Salaried staff,7.65% of gross
+upside,12,2027-02-22,2027-02-26,out,subscriptions,610.00,recurring,Phones and internet 2027-02-28,Phones and internet,
+upside,13,2027-03-01,2027-03-01,in,pipeline_collections,4533.61,pipeline,sales 2027-01-18,,lag 6 week(s)
+upside,13,2027-03-01,2027-03-01,in,pipeline_collections,14562.84,pipeline,sales 2027-01-25,,lag 5 week(s)
+upside,13,2027-03-01,2027-03-01,in,pipeline_collections,29708.45,pipeline,sales 2027-02-01,,lag 4 week(s)
+upside,13,2027-03-01,2027-03-01,in,pipeline_collections,27362.39,pipeline,sales 2027-02-08,,lag 3 week(s)
+upside,13,2027-03-01,2027-03-01,in,pipeline_collections,14273.75,pipeline,sales 2027-02-15,,lag 2 week(s)
+upside,13,2027-03-01,2027-03-01,in,pipeline_collections,5044.35,pipeline,sales 2027-02-22,,lag 1 week(s)
+upside,13,2027-03-01,2027-03-01,out,forecast_purchases,32409.22,pipeline,purchases 2027-02-01,,
+upside,13,2027-03-01,2027-03-01,out,rent,14500.00,recurring,Warehouse lease 2027-03-01,Warehouse lease,
+upside,13,2027-03-01,2027-03-03,out,subscriptions,420.00,recurring,Accounting software 2027-03-03,Accounting software,
+upside,13,2027-03-01,2027-03-05,out,other_disbursements,2300.00,recurring,Fuel cards 2027-03-05,Fuel cards,
+upside,13,2027-03-01,2027-03-05,out,payroll,46000.00,payroll,Hourly crew 2027-03-05,Hourly crew,
+upside,13,2027-03-01,2027-03-05,out,payroll_tax,3519.00,payroll,Hourly crew 2027-03-05,Hourly crew,7.65% of gross

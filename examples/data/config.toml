@@ -1,0 +1,68 @@
+# Example Supply Co. (fictional) 13-week cash forecast settings.
+[company]
+name = "Example Supply Co."
+currency = "USD"
+
+[forecast]
+weeks = 13
+week_start = "MON"
+receipt_roll = "following"   # customer receipts that land on a weekend or holiday move to the next business day
+payment_roll = "preceding"   # payments move to the previous business day so they are not late
+holidays = ["2026-12-25", "2027-01-01", "2027-01-18", "2027-02-15"]
+
+[cash]
+min_cash = "75000"
+
+[revolver]
+enabled = true
+limit = "250000"
+rate_pct = "8.5"
+opening_balance = "40000"
+draw_increment = "5000"
+auto_repay = true
+repay_cushion = "25000"
+day_count = 365
+
+[ar]
+method = "point"     # or "empirical" to spread each invoice over the customer's history
+min_history = 3
+
+[ap]
+take_discounts = true
+discount_buffer = "10000"
+hold_vendors = ["Quarry Pallets"]
+day_count = 365
+purchase_lag_weeks = 4
+
+[pipeline]
+# share of each week's new invoicing collected 0, 1, 2, ... weeks later
+lag_weeks = ["0", "0.05", "0.15", "0.30", "0.30", "0.15", "0.05"]
+
+[[payroll]]
+name = "Hourly crew"
+frequency = "biweekly"
+anchor = "2026-12-11"
+gross = "46000"
+employer_tax_pct = "7.65"
+
+[[payroll]]
+name = "Salaried staff"
+frequency = "semimonthly"
+days = ["15", "last"]
+gross = "31000"
+employer_tax_pct = "7.65"
+
+[scenarios.base]
+lateness = "median"
+haircut_pct = "0"
+pipeline_factor = "1.00"
+
+[scenarios.downside]
+lateness = "p75"
+haircut_pct = "5"
+pipeline_factor = "0.85"
+
+[scenarios.upside]
+lateness = "p25"
+haircut_pct = "0"
+pipeline_factor = "1.10"

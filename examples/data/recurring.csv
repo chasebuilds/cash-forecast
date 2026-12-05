@@ -1,0 +1,11 @@
+name,category,direction,amount,frequency,day,months,start,end
+Warehouse lease,rent,out,14500.00,monthly,1,,,
+Forklift loan,debt_service,out,3200.00,monthly,15,,,
+Delivery van loan,debt_service,out,1150.00,monthly,20,,,
+Accounting software,subscriptions,out,420.00,monthly,3,,,
+Inventory system,subscriptions,out,890.00,monthly,10,,,
+Phones and internet,subscriptions,out,610.00,monthly,last,,,
+Fuel cards,other_disbursements,out,2300.00,weekly,FRI,,,
+General liability insurance,insurance,out,9800.00,quarterly,5,1;4;7;10,,
+Estimated income tax,taxes,out,26000.00,quarterly,15,1;4;6;9,,
+Scrap metal rebate,other_receipts,in,650.00,biweekly,WED,,2026-12-02,

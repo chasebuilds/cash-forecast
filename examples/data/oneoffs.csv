@@ -1,0 +1,5 @@
+date,description,category,direction,amount
+2026-12-28,Replacement box truck,capex,out,68000.00
+2026-12-31,Year-end bonuses,payroll,out,18000.00
+2027-01-22,Insurance claim settlement,other_receipts,in,12400.00
+2027-02-10,Racking upgrade,capex,out,21500.00
